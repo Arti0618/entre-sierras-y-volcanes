@@ -117,4 +117,189 @@
   } else {
     revealElements.forEach((el) => el.classList.add("is-visible"));
   }
+
+  // ---------- Pestañas de propuestas (por integrante) ----------
+  const proposalTabsData = [
+    {
+      id: "xitlally",
+      name: "Xitlally Suarez",
+      role: "Presidenta",
+      career: "Fitotecnia",
+      photo: "assets/img/equipo/xitlally-suarez.jpg",
+      alt: "Fotografía de Xitlally Suarez",
+      proposals: [
+        "Representar a los estudiantes ante las autoridades.",
+        "Canal directo y buzón de propuestas.",
+        "Convenios y apoyos con instituciones.",
+        "Seguimiento puntual a las demandas del estudiantado.",
+      ],
+    },
+    {
+      id: "gabriela",
+      name: "Gabriela Cortes",
+      role: "Secretaria General",
+      career: "DICEA",
+      photo: "assets/img/equipo/gabriela-cortes.jpg",
+      alt: "Fotografía de Gabriela Cortes",
+      proposals: [
+        "Representar a los estudiantes ante las autoridades.",
+        "Canal directo y buzón de propuestas.",
+        "Convenios y apoyos con instituciones.",
+        "Seguimiento puntual a las demandas del estudiantado.",
+      ],
+    },
+    {
+      id: "mauro",
+      name: "Mauro Cervantes",
+      role: "Vicepresidente",
+      career: "DICEA",
+      photo: "assets/img/equipo/mauro-cervantes.jpg",
+      alt: "Fotografía de Mauro Cervantes",
+      proposals: [
+        "Representar a los estudiantes ante las autoridades.",
+        "Canal directo y buzón de propuestas.",
+        "Convenios y apoyos con instituciones.",
+        "Seguimiento puntual a las demandas del estudiantado.",
+      ],
+    },
+    {
+      id: "frida",
+      name: "Frida Olmos",
+      role: "Secretaria Académica",
+      career: "Fitotecnia",
+      photo: "assets/img/equipo/frida-olmos.jpg",
+      alt: "Fotografía de Frida Olmos",
+      proposals: [
+        "Asesorías y grupos de estudio por materia.",
+        "Talleres de métodos de estudio y preparación de exámenes.",
+        "Banco de apuntes y materiales compartidos.",
+        "Charlas con egresados y especialistas.",
+      ],
+    },
+    {
+      id: "fabian",
+      name: "Fabián Sánchez",
+      role: "Secretario de Deportes",
+      career: "Fitotecnia",
+      photo: "assets/img/equipo/fabian-sanchez.jpg",
+      alt: "Fotografía de Fabián Sánchez",
+      proposals: [
+        "Torneos internos de fútbol, básquetbol y voleibol.",
+        "Jornadas recreativas y activación física.",
+        "Gestión de espacios y material deportivo.",
+        "Impulso a equipos representativos.",
+      ],
+    },
+    {
+      id: "alejandra",
+      name: "Alejandra Domínguez",
+      role: "Secretaria de Cultura",
+      career: "Preparatoria Agrícola",
+      photo: "assets/img/equipo/alejandra-dominguez.jpg",
+      alt: "Fotografía de Alejandra Domínguez",
+      proposals: [
+        "Festival cultural y noche de talentos.",
+        "Talleres de danza, música y pintura.",
+        "Concursos de fotografía y poesía.",
+        "Salidas culturales y visitas guiadas.",
+      ],
+    },
+    {
+      id: "johana",
+      name: "Johana Rojas",
+      role: "Tesorera",
+      career: "Zootecnia",
+      photo: "assets/img/equipo/johana-rojas.jpg",
+      alt: "Fotografía de Johana Rojas",
+      proposals: [
+        "Transparencia en el manejo de recursos.",
+        "Apoyo en trámites y servicios estudiantiles.",
+        "Campañas de salud y bienestar.",
+        "Informe periódico de ingresos y gastos.",
+      ],
+    },
+    {
+      id: "david",
+      name: "David Barrientos",
+      role: "Secretario de Difusión y Medios",
+      career: "Horticultura",
+      photo: "assets/img/equipo/david-barrientos.jpg",
+      alt: "Fotografía de David Barrientos",
+      proposals: [
+        "Comunicación oficial clara y oportuna en redes.",
+        "Cobertura de eventos y actividades.",
+        "Diseño de materiales informativos.",
+        "Boletín digital de la planilla.",
+      ],
+    },
+  ];
+
+  const proposalPanel = document.getElementById("proposalPanel");
+  const proposalPanelContent = document.getElementById("proposalPanelContent");
+  const proposalTabBtns = Array.from(
+    document.querySelectorAll('.proposal-tabs [role="tab"]')
+  );
+  const tabBtnById = {};
+  proposalTabBtns.forEach((btn) => {
+    tabBtnById[btn.dataset.tab] = btn;
+  });
+
+  const renderProposalTab = (tabId) => {
+    const tab = proposalTabsData.find((t) => t.id === tabId);
+    if (!tab || !proposalPanelContent) return;
+
+    proposalPanelContent.innerHTML = `
+      <aside class="proposal-member">
+        <div class="team-photo">
+          <img src="${tab.photo}" alt="${tab.alt}" width="400" height="400">
+        </div>
+        <span class="role">${tab.role}</span>
+        <h3>${tab.name}</h3>
+        <p class="career">${tab.career}</p>
+      </aside>
+      <div class="proposal-list-wrap">
+        <h3 class="proposal-list-title">Propuestas</h3>
+        <ul class="proposal-list">
+          ${tab.proposals.map((p) => `<li>${p}</li>`).join("")}
+        </ul>
+      </div>`;
+
+    if (proposalPanel) {
+      proposalPanel.setAttribute("aria-labelledby", "proposalTab-" + tab.id);
+    }
+  };
+
+  proposalTabBtns.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      proposalTabBtns.forEach((b) => {
+        b.setAttribute("aria-selected", "false");
+      });
+      btn.setAttribute("aria-selected", "true");
+      renderProposalTab(btn.dataset.tab);
+    });
+  });
+
+  // Al hacer clic en una tarjeta del equipo se abre su pestaña de propuestas
+  document.querySelectorAll(".team-card").forEach((card) => {
+    card.querySelectorAll(".ig-btn").forEach((ig) => {
+      ig.addEventListener("click", (e) => e.stopPropagation());
+    });
+    card.addEventListener("click", () => {
+      const h3 = card.querySelector("h3");
+      const name = h3 ? h3.textContent.trim() : "";
+      const tab = proposalTabsData.find((t) => t.name === name);
+      const btn = tab && tabBtnById[tab.id];
+      if (btn) {
+        btn.click();
+      }
+    });
+  });
+
+  if (proposalTabBtns.length) {
+    proposalTabBtns.forEach((b) => {
+      b.setAttribute("aria-selected", "false");
+    });
+    proposalTabBtns[0].setAttribute("aria-selected", "true");
+    renderProposalTab(proposalTabBtns[0].dataset.tab);
+  }
 })();

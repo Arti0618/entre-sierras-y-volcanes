@@ -594,67 +594,108 @@ h1, h2, h3, h4 {
 }
 
 /* ===================== PROPUESTAS ===================== */
-.proposals-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-  gap: 1.5rem;
+.proposal-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.55rem;
+  margin-bottom: clamp(1.75rem, 3vw, 2.5rem);
 }
 
-.proposal-card {
+.tab-btn {
+  padding: 0.6rem 1.2rem;
+  border: 1.5px solid var(--line);
+  border-radius: 999px;
+  background: var(--white);
+  color: var(--navy);
+  font-family: "Inter", sans-serif;
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tab-btn:hover {
+  border-color: var(--turq);
+  color: var(--turq-dark);
+}
+
+.tab-btn[aria-selected="true"] {
+  background: var(--turq-dark);
+  border-color: var(--turq-dark);
+  color: #fff;
+  box-shadow: 0 10px 20px rgba(10, 116, 128, 0.3);
+}
+
+.proposal-panel {
   background: var(--white);
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  padding: 1.8rem 1.6rem;
+  padding: clamp(1.5rem, 3vw, 2.25rem);
   box-shadow: var(--shadow-sm);
-  transition: transform 0.28s ease, box-shadow 0.28s ease,
-    border-color 0.28s ease;
 }
 
-.proposal-card:hover {
-  transform: translateY(-5px);
-  border-color: rgba(18, 169, 184, 0.45);
-  box-shadow: var(--shadow-md);
-}
-
-.proposal-icon {
-  width: 52px;
-  height: 52px;
+.proposal-layout {
   display: grid;
-  place-items: center;
-  border-radius: 15px;
-  background: var(--turq-soft);
-  color: var(--turq-dark);
-  margin-bottom: 1.1rem;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: clamp(1.5rem, 3vw, 2.25rem);
+  align-items: start;
 }
 
-.proposal-icon svg {
-  width: 26px;
-  height: 26px;
+.proposal-member {
+  text-align: center;
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1.75rem 1.5rem;
 }
 
-.proposal-card h3 {
-  font-size: 1.12rem;
-  font-weight: 700;
-  margin-bottom: 0.8rem;
+.proposal-member .team-photo {
+  width: 118px;
+  height: 118px;
+  margin-bottom: 1rem;
 }
 
-.proposal-card ul {
+.proposal-member h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  margin-bottom: 0.3rem;
+}
+
+.proposal-member .career {
+  margin-bottom: 0;
+}
+
+.proposal-list-wrap {
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1.75rem;
+}
+
+.proposal-list-title {
+  font-size: 1.2rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+}
+
+.proposal-list {
   list-style: none;
 }
 
-.proposal-card li {
+.proposal-list li {
   position: relative;
-  padding: 0.35rem 0 0.35rem 1.5rem;
-  font-size: 0.92rem;
+  padding: 0.4rem 0 0.4rem 1.6rem;
+  font-size: 0.94rem;
   color: var(--text);
   line-height: 1.55;
 }
 
-.proposal-card li::before {
+.proposal-list li::before {
   content: "\2713";
   position: absolute;
   left: 0;
-  top: 0.35rem;
+  top: 0.42rem;
   color: var(--turq-dark);
   font-weight: 800;
   font-size: 0.85rem;
@@ -908,6 +949,10 @@ h1, h2, h3, h4 {
   }
 
   .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .proposal-layout {
     grid-template-columns: 1fr;
   }
 
