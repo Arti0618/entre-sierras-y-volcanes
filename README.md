@@ -5,7 +5,7 @@ Sitio web oficial de la planilla estudiantil **Entre Sierras y Volcanes** de
 
 > “Sierras que nos dan raíces, volcanes que nos dan fuerza”
 
-🌐 Dominio: https://entsierrasyvolcanes.great-site.net
+🌐 Dominio: https://entresierrasyvolcanes.great-site.net/index.html?i=1#inicio
 
 📸 Instagram oficial: [@entre.sierras.y.volcanes](https://www.instagram.com/entre.sierras.y.volcanes/)
 
