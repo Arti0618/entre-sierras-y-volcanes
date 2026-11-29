@@ -216,11 +216,11 @@
       alt: "Fotografía de Johana Rojas",
       listTitle: "Mis propuestas",
       proposals: [
-        "01 · Organización digital: Un registro actualizado para dar seguimiento a cada movimiento económico.",
-        "02 · Planeación de gastos: Prever los costos de las actividades para aprovechar mejor los recursos.",
-        "03 · Comprobación ordenada: Conservar los comprobantes y respaldos de cada gasto realizado.",
-        "04 · Balances por evento: Conocer los resultados económicos al finalizar cada actividad.",
-        "05 · Compras inteligentes: Comparar precios y opciones antes de realizar cualquier adquisición.",
+        "Organización digital: Un registro actualizado para dar seguimiento a cada movimiento económico.",
+        "Planeación de gastos: Prever los costos de las actividades para aprovechar mejor los recursos.",
+        "Comprobación ordenada: Conservar los comprobantes y respaldos de cada gasto realizado.",
+        "Balances por evento: Conocer los resultados económicos al finalizar cada actividad.",
+        "Compras inteligentes: Comparar precios y opciones antes de realizar cualquier adquisición.",
       ],
     },
     {
