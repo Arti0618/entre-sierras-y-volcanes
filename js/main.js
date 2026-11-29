@@ -283,7 +283,9 @@
       btn.setAttribute("aria-selected", "true");
       const tab = proposalTabsData.find((t) => t.id === btn.dataset.tab);
       if (tab) {
-        btn.textContent = tab.name + " (" + tab.role + ")";
+        btn.innerHTML =
+          '<span class="tab-name">' + tab.name + "</span>" +
+          '<span class="tab-role">' + tab.role + "</span>";
       }
       renderProposalTab(btn.dataset.tab);
     });
@@ -309,7 +311,9 @@
     proposalTabBtns.forEach((btn) => {
       const tab = proposalTabsData.find((t) => t.id === btn.dataset.tab);
       if (tab) {
-        btn.textContent = tab.name + " (" + tab.role + ")";
+        btn.innerHTML =
+          '<span class="tab-name">' + tab.name + "</span>" +
+          '<span class="tab-role">' + tab.role + "</span>";
       }
     });
     proposalTabBtns[0].setAttribute("aria-selected", "true");

@@ -627,6 +627,24 @@ h1, h2, h3, h4 {
   box-shadow: 0 10px 20px rgba(10, 116, 128, 0.3);
 }
 
+.tab-btn .tab-name {
+  display: block;
+}
+
+.tab-btn .tab-role {
+  display: block;
+  margin-top: 0.12rem;
+  font-size: 0.66rem;
+  font-weight: 700;
+  color: var(--turq-dark);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.tab-btn[aria-selected="true"] .tab-role {
+  color: #d9f6f9;
+}
+
 .proposal-panel {
   background: var(--white);
   border: 1px solid var(--line);
