@@ -7,6 +7,8 @@ Sitio web oficial de la planilla estudiantil **Entre Sierras y Volcanes** de
 
 🌐 Dominio: https://entsierrasyvolcanes.great-site.net
 
+📸 Instagram oficial: [@entre.sierras.y.volcanes](https://www.instagram.com/entre.sierras.y.volcanes/)
+
 ---
 
 ## 📁 Estructura del proyecto
@@ -142,5 +144,5 @@ htdocs/
 
 - [ ] Reemplazar las 8 fotos provisionales por las fotografías reales.
 - [ ] Verificar y agregar los Instagram de Mauro y David.
-- [ ] Crear la cuenta oficial de Instagram de la planilla y enlazarla.
 - [ ] Sustituir el logotipo vectorial por el logotipo oficial si se dispone de él.
+- [x] Enlazar la cuenta oficial de Instagram de la planilla.
