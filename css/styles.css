@@ -654,6 +654,7 @@ h1, h2, h3, h4 {
   position: relative;
   width: 100%;
   max-width: 230px;
+  height: auto;
   aspect-ratio: 3 / 4;
   margin: 0 auto 1rem;
   border-radius: 14px;
