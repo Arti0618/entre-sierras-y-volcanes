@@ -141,11 +141,14 @@
       career: "DICEA",
       photo: "assets/img/equipo/gabriela-cortes.jpg",
       alt: "Fotografía de Gabriela Cortes",
+      listTitle: "Secretaría General",
       proposals: [
-        "Representar a los estudiantes ante las autoridades.",
-        "Canal directo y buzón de propuestas.",
-        "Convenios y apoyos con instituciones.",
-        "Seguimiento puntual a las demandas del estudiantado.",
+        "Escuchar y representar las necesidades e inquietudes de los estudiantes.",
+        "Fomentar la unión y participación de la comunidad estudiantil.",
+        "Fortalecer la comunicación entre la asociación y los estudiantes.",
+        "Impulsar actividades académicas, culturales y sociales.",
+        "Promover la identidad, cultura y tradiciones de Puebla.",
+        "Trabajar con responsabilidad y compromiso.",
       ],
     },
     {
@@ -183,11 +186,11 @@
       career: "Fitotecnia",
       photo: "assets/img/equipo/fabian-sanchez.jpg",
       alt: "Fotografía de Fabián Sánchez",
+      listTitle: "Deportes",
       proposals: [
-        "Torneos internos de fútbol, básquetbol y voleibol.",
-        "Jornadas recreativas y activación física.",
-        "Gestión de espacios y material deportivo.",
-        "Impulso a equipos representativos.",
+        "Fomentar la participación deportiva de los estudiantes poblanos.",
+        "Organizar actividades que fortalezcan la convivencia entre compañeros.",
+        "Impulsar el talento deportivo de nuestra comunidad.",
       ],
     },
     {
@@ -211,11 +214,13 @@
       career: "Zootecnia",
       photo: "assets/img/equipo/johana-rojas.jpg",
       alt: "Fotografía de Johana Rojas",
+      listTitle: "Mis propuestas",
       proposals: [
-        "Transparencia en el manejo de recursos.",
-        "Apoyo en trámites y servicios estudiantiles.",
-        "Campañas de salud y bienestar.",
-        "Informe periódico de ingresos y gastos.",
+        "01 · Organización digital: Un registro actualizado para dar seguimiento a cada movimiento económico.",
+        "02 · Planeación de gastos: Prever los costos de las actividades para aprovechar mejor los recursos.",
+        "03 · Comprobación ordenada: Conservar los comprobantes y respaldos de cada gasto realizado.",
+        "04 · Balances por evento: Conocer los resultados económicos al finalizar cada actividad.",
+        "05 · Compras inteligentes: Comparar precios y opciones antes de realizar cualquier adquisición.",
       ],
     },
     {
@@ -225,11 +230,12 @@
       career: "Horticultura",
       photo: "assets/img/equipo/david-barrientos.jpg",
       alt: "Fotografía de David Barrientos",
+      listTitle: "Difusión y Medios",
       proposals: [
-        "Comunicación oficial clara y oportuna en redes.",
-        "Cobertura de eventos y actividades.",
-        "Diseño de materiales informativos.",
-        "Boletín digital de la planilla.",
+        "Generar identidad",
+        "Mejorar la difusión de sus actividades",
+        "Fortalecer la comunicación de la comunidad",
+        "Mantener informada a nuestra comunidad",
       ],
     },
   ];
@@ -253,12 +259,12 @@
         <div class="team-photo">
           <img src="${tab.photo}" alt="${tab.alt}" width="400" height="400">
         </div>
-        <span class="role">${tab.role}</span>
         <h3>${tab.name}</h3>
+        <span class="role">${tab.role}</span>
         <p class="career">${tab.career}</p>
       </aside>
       <div class="proposal-list-wrap">
-        <h3 class="proposal-list-title">Propuestas</h3>
+        <h3 class="proposal-list-title">${tab.listTitle || "Propuestas"}</h3>
         <ul class="proposal-list">
           ${tab.proposals.map((p) => `<li>${p}</li>`).join("")}
         </ul>
@@ -275,6 +281,10 @@
         b.setAttribute("aria-selected", "false");
       });
       btn.setAttribute("aria-selected", "true");
+      const tab = proposalTabsData.find((t) => t.id === btn.dataset.tab);
+      if (tab) {
+        btn.textContent = tab.name + " (" + tab.role + ")";
+      }
       renderProposalTab(btn.dataset.tab);
     });
   });
@@ -296,8 +306,11 @@
   });
 
   if (proposalTabBtns.length) {
-    proposalTabBtns.forEach((b) => {
-      b.setAttribute("aria-selected", "false");
+    proposalTabBtns.forEach((btn) => {
+      const tab = proposalTabsData.find((t) => t.id === btn.dataset.tab);
+      if (tab) {
+        btn.textContent = tab.name + " (" + tab.role + ")";
+      }
     });
     proposalTabBtns[0].setAttribute("aria-selected", "true");
     renderProposalTab(proposalTabBtns[0].dataset.tab);
