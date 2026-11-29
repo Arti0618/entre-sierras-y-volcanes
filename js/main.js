@@ -128,10 +128,10 @@
       photo: "assets/img/equipo/xitlally-suarez.jpg",
       alt: "Fotografía de Xitlally Suarez",
       proposals: [
-        "Representar a los estudiantes ante las autoridades.",
-        "Canal directo y buzón de propuestas.",
-        "Convenios y apoyos con instituciones.",
-        "Seguimiento puntual a las demandas del estudiantado.",
+        "Dedicar tiempo y esfuerzo a las actividades y necesidades de la asociación.",
+        "Crear canales de comunicación para escuchar, atender y dar seguimiento a las necesidades de los estudiantes.",
+        "Informar periódicamente sobre actividades, acuerdos, recursos y resultados de la mesa directiva.",
+        "Gestionar el apoyo de autobuses para facilitar el regreso de nuestros estudiantes a casa durante los periodos vacacionales.",
       ],
     },
     {
