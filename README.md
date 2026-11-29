@@ -43,7 +43,7 @@ Sitio web oficial de la planilla estudiantil **Entre Sierras y Volcanes** de
 | Cargo | Nombre | Carrera | Instagram |
 |---|---|---|---|
 | Presidenta | Xitlally Suarez | Fitotecnia | [@xit_Suarez](https://www.instagram.com/xit_Suarez/) |
-| Vicepresidente | Mauro Cervantes | DICEA | ⏳ Por verificar |
+| Vicepresidente | Mauro Cervantes | [@J_bal64](https://www.instagram.com/j_bal64/) |
 | Secretaria General | Gabriela Cortes | DICEA | [@gabyy__cortes10](https://www.instagram.com/gabyy__cortes10/) |
 | Tesorera | Johana Rojas | Zootecnia | [@johana.rjs15](https://www.instagram.com/johana.rjs15/) |
 | Secretario de Deportes | Fabián Sánchez | Fitotecnia | [@fabian_sz_](https://www.instagram.com/fabian_sz_/) |
