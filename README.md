@@ -21,7 +21,7 @@ Sitio web oficial de la planilla estudiantil **Entre Sierras y Volcanes** de
 │   └── main.js                # Menú móvil, navegación activa, animaciones
 ├── assets/
 │   └── img/
-│       ├── logo.svg           # Logotipo vectorial de la planilla
+│       ├── logo-oficial.png  # Logotipo oficial de la planilla (círculo, fondo transparente)
 │       └── equipo/            # Fotos del equipo (8 archivos)
 │           ├── xitlally-suarez.svg
 │           ├── mauro-cervantes.svg
@@ -144,5 +144,5 @@ htdocs/
 
 - [ ] Reemplazar las 8 fotos provisionales por las fotografías reales.
 - [ ] Verificar y agregar los Instagram de Mauro y David.
-- [ ] Sustituir el logotipo vectorial por el logotipo oficial si se dispone de él.
+- [x] Sustituir el logotipo vectorial por el logotipo oficial (logo-oficial.png, 800x800, fondo transparente).
 - [x] Enlazar la cuenta oficial de Instagram de la planilla.
