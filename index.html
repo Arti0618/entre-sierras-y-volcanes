@@ -2,227 +2,623 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Planilla estudiantil Entre Sierras y Volcanes de AEEP-UACh, periodo 2026-2027. Conoce a nuestro equipo y nuestras propuestas.">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <meta
+    name="description"
+    content="Planilla estudiantil Entre Sierras y Volcanes de AEEP-UACh, periodo 2026-2027. Conoce a nuestro equipo y nuestras propuestas."
+  >
+
   <meta name="theme-color" content="#e9f3fb">
-  <meta property="og:title" content="Entre Sierras y Volcanes | AEEP-UACh 2026-2027">
-  <meta property="og:description" content="Sierras que nos dan raíces, volcanes que nos dan fuerza. Planilla estudiantil AEEP-UACh, periodo 2026-2027.">
+
+  <meta
+    property="og:title"
+    content="Entre Sierras y Volcanes | AEEP-UACh 2026-2027"
+  >
+
+  <meta
+    property="og:description"
+    content="Sierras que nos dan raíces, volcanes que nos dan fuerza. Planilla estudiantil AEEP-UACh, periodo 2026-2027."
+  >
+
   <meta property="og:type" content="website">
   <meta property="og:image" content="assets/img/logo-oficial.png">
+
   <title>Entre Sierras y Volcanes | Planilla AEEP-UACh 2026-2027</title>
-  <link rel="icon" type="image/png" href="assets/img/logo-oficial.png">
+
+  <link
+    rel="icon"
+    type="image/png"
+    href="assets/img/logo-oficial.png"
+  >
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css">
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  >
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="css/styles.css?v=5">
+
+  <!-- Optimización móvil de la sección Propuestas -->
+  <style>
+    @media (max-width: 768px) {
+      #propuestas,
+      #propuestas .container {
+        overflow: visible;
+      }
+
+      .proposal-tabs {
+        position: sticky;
+        top: 68px;
+        z-index: 50;
+
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        gap: 8px;
+
+        width: 100%;
+        margin: 0 0 16px;
+        padding: 10px 8px;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        background: rgba(233, 243, 251, 0.96);
+        border-top: 1px solid rgba(8, 41, 79, 0.1);
+        border-bottom: 1px solid rgba(8, 41, 79, 0.12);
+
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+
+        scroll-snap-type: x proximity;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+      }
+
+      .proposal-tabs::-webkit-scrollbar {
+        display: none;
+      }
+
+      .proposal-tabs .tab-btn {
+        flex: 0 0 auto;
+        min-width: 145px;
+        max-width: 180px;
+        padding: 9px 13px;
+        line-height: 1.15;
+        white-space: normal;
+        scroll-snap-align: center;
+      }
+
+      .proposal-tabs .tab-btn span {
+        display: block;
+        font-size: 0.88rem;
+        font-weight: 700;
+      }
+
+      .proposal-tabs .tab-btn small {
+        display: block;
+        margin-top: 4px;
+        font-size: 0.65rem;
+        font-weight: 700;
+        line-height: 1.15;
+        text-transform: uppercase;
+      }
+
+      .proposal-panel {
+        margin-top: 12px;
+        scroll-margin-top: 165px;
+      }
+
+      .proposal-layout {
+        display: block;
+      }
+
+      .proposal-member {
+        padding: 16px;
+        text-align: center;
+      }
+
+      .proposal-member-photo {
+        width: 145px;
+        height: 185px;
+        margin: 0 auto 12px;
+        overflow: hidden;
+        border-radius: 12px;
+      }
+
+      .proposal-member-photo img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 12px;
+      }
+
+      .proposal-member h3 {
+        margin: 8px 0 4px;
+      }
+
+      .proposal-member .career {
+        margin-bottom: 0;
+      }
+
+      .proposal-list-wrap {
+        margin-top: 12px;
+        padding: 18px 16px;
+      }
+
+      .proposal-list {
+        padding-left: 20px;
+      }
+
+      .proposal-list li {
+        margin-bottom: 12px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-  <a class="skip-link" href="#equipo">Saltar al contenido principal</a>
+  <a class="skip-link" href="#equipo">
+    Saltar al contenido principal
+  </a>
 
   <!-- ===================== ENCABEZADO ===================== -->
+
   <header class="site-header" id="top">
     <div class="container header-inner">
+
       <a class="brand" href="#inicio">
-        <img class="brand-logo" src="assets/img/logo-oficial.png" alt="" width="48" height="48">
+        <img
+          class="brand-logo"
+          src="assets/img/logo-oficial.png"
+          alt="Logotipo de Entre Sierras y Volcanes"
+          width="48"
+          height="48"
+        >
+
         <span class="brand-text">
           <strong>Entre Sierras y Volcanes</strong>
           <small>AEEP-UACh · 2026-2027</small>
         </span>
       </a>
 
-      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menú de navegación">
-        <span></span><span></span><span></span>
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="navMenu"
+        aria-label="Abrir menú de navegación"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
 
-      <nav class="nav" id="navMenu" aria-label="Navegación principal">
+      <nav
+        class="nav"
+        id="navMenu"
+        aria-label="Navegación principal"
+      >
         <a href="#inicio">Inicio</a>
         <a href="#equipo">Equipo</a>
         <a href="#propuestas">Propuestas</a>
         <a href="#contacto">Contacto</a>
         <a class="nav-cta" href="#equipo">Conócenos</a>
       </nav>
+
     </div>
   </header>
 
   <main id="inicio">
 
     <!-- ===================== PORTADA ===================== -->
+
     <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-glow hero-glow--one" aria-hidden="true"></div>
-      <div class="hero-glow hero-glow--two" aria-hidden="true"></div>
+
+      <div
+        class="hero-glow hero-glow--one"
+        aria-hidden="true"
+      ></div>
+
+      <div
+        class="hero-glow hero-glow--two"
+        aria-hidden="true"
+      ></div>
 
       <div class="container hero-inner">
-        <span class="period-badge">AEEP-UACh · Periodo 2026-2027</span>
 
-        <img class="hero-logo" src="assets/img/logo-oficial.png" alt="Emblema de la planilla Entre Sierras y Volcanes" width="220" height="220">
+        <span class="period-badge">
+          AEEP-UACh · Periodo 2026-2027
+        </span>
 
-        <h1 id="hero-title">Entre Sierras y Volcanes</h1>
-        <p class="hero-kicker">Planilla estudiantil · AEEP-UACh</p>
-        <p class="hero-motto">“Sierras que nos dan raíces, volcanes que nos dan fuerza”</p>
+        <img
+          class="hero-logo"
+          src="assets/img/logo-oficial.png"
+          alt="Emblema de la planilla Entre Sierras y Volcanes"
+          width="220"
+          height="220"
+        >
+
+        <h1 id="hero-title">
+          Entre Sierras y Volcanes
+        </h1>
+
+        <p class="hero-kicker">
+          Planilla estudiantil · AEEP-UACh
+        </p>
+
+        <p class="hero-motto">
+          “Sierras que nos dan raíces, volcanes que nos dan fuerza”
+        </p>
 
         <div class="hero-actions">
+
           <a class="btn btn-primary" href="#equipo">
             Conoce al equipo
-            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+
+            <svg
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <path
+                d="M5 12h14M13 6l6 6-6 6"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              ></path>
+            </svg>
           </a>
-          <a class="btn btn-ghost" href="#propuestas">Nuestras propuestas</a>
+
+          <a class="btn btn-ghost" href="#propuestas">
+            Nuestras propuestas
+          </a>
+
         </div>
       </div>
     </section>
 
     <!-- ===================== VALORES ===================== -->
+
     <section class="values" aria-label="Nuestros valores">
       <div class="container values-grid">
+
         <article class="value-item reveal">
           <span class="value-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-7"/><path d="M12 14c0-4-3-6-7-6 0 4 3 6 7 6z"/><path d="M12 14c0-4 3-6 7-6 0 4-3 6-7 6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 21v-7"></path>
+              <path d="M12 14c0-4-3-6-7-6 0 4 3 6 7 6z"></path>
+              <path d="M12 14c0-4 3-6 7-6 0 4-3 6-7 6z"></path>
+            </svg>
           </span>
+
           <div>
             <h2>Raíces</h2>
-            <p>Identidad y pertenencia por nuestra escuela y nuestra comunidad.</p>
+            <p>
+              Identidad y pertenencia por nuestra escuela y nuestra comunidad.
+            </p>
           </div>
         </article>
+
         <article class="value-item reveal">
           <span class="value-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s5 4.5 5 9a5 5 0 0 1-10 0c0-2 1-3.5 2-5 .5 1.5 1.5 2 2 2 0-2 1-4 1-6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 3s5 4.5 5 9a5 5 0 0 1-10 0c0-2 1-3.5 2-5 .5 1.5 1.5 2 2 2 0-2 1-4 1-6z"></path>
+            </svg>
           </span>
+
           <div>
             <h2>Fuerza</h2>
-            <p>Energía y compromiso para transformar ideas en acciones.</p>
+            <p>
+              Energía y compromiso para transformar ideas en acciones.
+            </p>
           </div>
         </article>
+
         <article class="value-item reveal">
           <span class="value-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="m9 12 2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"></path>
+              <path d="m9 12 2 2 4-4"></path>
+            </svg>
           </span>
+
           <div>
             <h2>Compromiso</h2>
-            <p>Trabajo transparente y cercano, todos los días del periodo.</p>
+            <p>
+              Trabajo transparente y cercano durante todo el periodo.
+            </p>
           </div>
         </article>
+
       </div>
     </section>
 
     <!-- ===================== NUESTRO EQUIPO ===================== -->
-    <section class="section" id="equipo" aria-labelledby="equipo-title">
+
+    <section
+      class="section"
+      id="equipo"
+      aria-labelledby="equipo-title"
+    >
       <div class="container">
+
         <header class="section-head reveal">
           <span class="eyebrow">Nuestro equipo</span>
-          <h2 id="equipo-title">Las personas detrás de la planilla</h2>
-          <p>Un equipo multidisciplinario de estudiantes comprometidos con representar y acompañar a nuestra comunidad durante el periodo 2026-2027.</p>
+
+          <h2 id="equipo-title">
+            Las personas detrás de la planilla
+          </h2>
+
+          <p>
+            Un equipo multidisciplinario de estudiantes comprometidos con
+            representar y acompañar a nuestra comunidad durante el periodo
+            2026-2027.
+          </p>
         </header>
 
         <div class="team-grid">
 
           <!-- Presidenta -->
+
           <article class="team-card reveal">
             <div class="team-photo">
-              <img src="assets/img/equipo/xitlally-suarez.jpg" alt="Fotografía de Xitlally Suarez" width="400" height="400" loading="lazy">
+              <img
+                src="assets/img/equipo/xitlally-suarez.jpg"
+                alt="Fotografía de Xitlally Suarez"
+                width="400"
+                height="400"
+                loading="lazy"
+              >
             </div>
+
             <span class="role">Presidenta</span>
             <h3>Xitlally Suarez</h3>
             <p class="career">Fitotecnia</p>
-            <a class="ig-btn" href="https://www.instagram.com/xit_Suarez/" target="_blank" rel="noopener noreferrer" aria-label="Instagram: @xit_Suarez">
-              <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.4.6.2 1 .5 1.5 1 .5.5.8.9 1 1.5.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.4 2.3-.2.6-.5 1-1 1.5-.5.5-.9.8-1.5 1-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.4-.6-.2-1-.5-1.5-1-.5-.5-.8-.9-1-1.5-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.4-2.3.2-.6.5-1 1-1.5.5-.5.9-.8 1.5-1 .4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.7.2-2.1.4-.5.2-.8.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.7.4 2.1.2.5.4.8.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.8-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.8-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.3-.1-1.7-.1-4.8-.1zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm5.4-2.9a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+
+            <a
+              class="ig-btn"
+              href="https://www.instagram.com/xit_Suarez/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram de Xitlally Suarez"
+            >
               @xit_Suarez
             </a>
           </article>
 
           <!-- Vicepresidente -->
+
           <article class="team-card reveal">
             <div class="team-photo">
-              <img src="assets/img/equipo/mauro-cervantes.jpg" alt="Fotografía de Mauro Cervantes" width="400" height="400" loading="lazy">
+              <img
+                src="assets/img/equipo/mauro-cervantes.jpg"
+                alt="Fotografía de Mauro Cervantes"
+                width="400"
+                height="400"
+                loading="lazy"
+              >
             </div>
+
             <span class="role">Vicepresidente</span>
             <h3>Mauro Cervantes</h3>
             <p class="career">DICEA</p>
-            <a class="ig-btn" href="https://www.instagram.com/J_bal64/" target="_blank" rel="noopener noreferrer" aria-label="Instagram: @J_bal64">
-              <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.4.6.2 1 .5 1.5 1 .5.5.8.9 1 1.5.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.4 2.3-.2.6-.5 1-1 1.5-.5.5-.9.8-1.5 1-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.4-.6-.2-1-.5-1.5-1-.5-.5-.8-.9-1-1.5-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.4-2.3.2-.6.5-1 1-1.5.5-.5.9-.8 1.5-1 .4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.7.2-2.1.4-.5.2-.8.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.7.4 2.1.2.5.4.8.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.8-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.8-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.3-.1-1.7-.1-4.8-.1zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm5.4-2.9a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+
+            <a
+              class="ig-btn"
+              href="https://www.instagram.com/J_bal64/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram de Mauro Cervantes"
+            >
               @J_bal64
             </a>
           </article>
 
           <!-- Secretaria General -->
+
           <article class="team-card reveal">
             <div class="team-photo">
-              <img src="assets/img/equipo/gabriela-cortes.jpg" alt="Fotografía de Gabriela Cortes" width="400" height="400" loading="lazy">
+              <img
+                src="assets/img/equipo/gabriela-cortes.jpg"
+                alt="Fotografía de Gabriela Cortes"
+                width="400"
+                height="400"
+                loading="lazy"
+              >
             </div>
+
             <span class="role">Secretaria General</span>
             <h3>Gabriela Cortes</h3>
             <p class="career">DICEA</p>
-            <a class="ig-btn" href="https://www.instagram.com/gabyy__cortes10/" target="_blank" rel="noopener noreferrer" aria-label="Instagram: @gabyy__cortes10">
-              <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.4.6.2 1 .5 1.5 1 .5.5.8.9 1 1.5.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.4 2.3-.2.6-.5 1-1 1.5-.5.5-.9.8-1.5 1-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.4-.6-.2-1-.5-1.5-1-.5-.5-.8-.9-1-1.5-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.4-2.3.2-.6.5-1 1-1.5.5-.5.9-.8 1.5-1 .4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.7.2-2.1.4-.5.2-.8.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.7.4 2.1.2.5.4.8.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.8-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.8-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.3-.1-1.7-.1-4.8-.1zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm5.4-2.9a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+
+            <a
+              class="ig-btn"
+              href="https://www.instagram.com/gabyy__cortes10/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram de Gabriela Cortes"
+            >
               @gabyy__cortes10
             </a>
           </article>
 
           <!-- Tesorera -->
+
           <article class="team-card reveal">
             <div class="team-photo">
-              <img src="assets/img/equipo/johana-rojas.jpg" alt="Fotografía de Johana Rojas" width="400" height="400" loading="lazy">
+              <img
+                src="assets/img/equipo/johana-rojas.jpg"
+                alt="Fotografía de Johana Rojas"
+                width="400"
+                height="400"
+                loading="lazy"
+              >
             </div>
+
             <span class="role">Tesorera</span>
             <h3>Johana Rojas</h3>
             <p class="career">Zootecnia</p>
-            <a class="ig-btn" href="https://www.instagram.com/johana.rjs15/" target="_blank" rel="noopener noreferrer" aria-label="Instagram: @johana.rjs15">
-              <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.4.6.2 1 .5 1.5 1 .5.5.8.9 1 1.5.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.4 2.3-.2.6-.5 1-1 1.5-.5.5-.9.8-1.5 1-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.4-.6-.2-1-.5-1.5-1-.5-.5-.8-.9-1-1.5-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.4-2.3.2-.6.5-1 1-1.5.5-.5.9-.8 1.5-1 .4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.7.2-2.1.4-.5.2-.8.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.7.4 2.1.2.5.4.8.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.8-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.8-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.3-.1-1.7-.1-4.8-.1zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm5.4-2.9a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+
+            <a
+              class="ig-btn"
+              href="https://www.instagram.com/johana.rjs15/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram de Johana Rojas"
+            >
               @johana.rjs15
             </a>
           </article>
 
           <!-- Secretario de Deportes -->
+
           <article class="team-card reveal">
             <div class="team-photo">
-              <img src="assets/img/equipo/fabian-sanchez.jpg" alt="Fotografía de Fabián Sánchez" width="400" height="400" loading="lazy">
+              <img
+                src="assets/img/equipo/fabian-sanchez.jpg"
+                alt="Fotografía de Fabián Sánchez"
+                width="400"
+                height="400"
+                loading="lazy"
+              >
             </div>
+
             <span class="role">Secretario de Deportes</span>
             <h3>Fabián Sánchez</h3>
             <p class="career">Fitotecnia</p>
-            <a class="ig-btn" href="https://www.instagram.com/fabian_sz_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram: @fabian_sz_">
-              <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.4.6.2 1 .5 1.5 1 .5.5.8.9 1 1.5.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.4 2.3-.2.6-.5 1-1 1.5-.5.5-.9.8-1.5 1-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.4-.6-.2-1-.5-1.5-1-.5-.5-.8-.9-1-1.5-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.4-2.3.2-.6.5-1 1-1.5.5-.5.9-.8 1.5-1 .4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.7.2-2.1.4-.5.2-.8.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.7.4 2.1.2.5.4.8.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.8-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.8-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.3-.1-1.7-.1-4.8-.1zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm5.4-2.9a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+
+            <a
+              class="ig-btn"
+              href="https://www.instagram.com/fabian_sz_/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram de Fabián Sánchez"
+            >
               @fabian_sz_
             </a>
           </article>
 
           <!-- Secretaria de Cultura -->
+
           <article class="team-card reveal">
             <div class="team-photo">
-              <img src="assets/img/equipo/alejandra-dominguez.jpg" alt="Fotografía de Alejandra Dominguez" width="400" height="400" loading="lazy">
+              <img
+                src="assets/img/equipo/alejandra-dominguez.jpg"
+                alt="Fotografía de Alejandra Dominguez"
+                width="400"
+                height="400"
+                loading="lazy"
+              >
             </div>
+
             <span class="role">Secretaria de Cultura</span>
             <h3>Alejandra Dominguez</h3>
             <p class="career">Preparatoria Agrícola</p>
-            <a class="ig-btn" href="https://www.instagram.com/dominguezz.al/" target="_blank" rel="noopener noreferrer" aria-label="Instagram: @dominguezz.al">
-              <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.4.6.2 1 .5 1.5 1 .5.5.8.9 1 1.5.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.4 2.3-.2.6-.5 1-1 1.5-.5.5-.9.8-1.5 1-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.4-.6-.2-1-.5-1.5-1-.5-.5-.8-.9-1-1.5-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.4-2.3.2-.6.5-1 1-1.5.5-.5.9-.8 1.5-1 .4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.7.2-2.1.4-.5.2-.8.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.7.4 2.1.2.5.4.8.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.8-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.8-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.3-.1-1.7-.1-4.8-.1zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm5.4-2.9a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+
+            <a
+              class="ig-btn"
+              href="https://www.instagram.com/dominguezz.al/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram de Alejandra Dominguez"
+            >
               @dominguezz.al
             </a>
           </article>
 
           <!-- Secretaria Académica -->
+
           <article class="team-card reveal">
             <div class="team-photo">
-              <img src="assets/img/equipo/frida-olmos.jpg" alt="Fotografía de Frida Olmos" width="400" height="400" loading="lazy">
+              <img
+                src="assets/img/equipo/frida-olmos.jpg"
+                alt="Fotografía de Frida Olmos"
+                width="400"
+                height="400"
+                loading="lazy"
+              >
             </div>
+
             <span class="role">Secretaria Académica</span>
             <h3>Frida Olmos</h3>
             <p class="career">Fitotecnia</p>
-            <a class="ig-btn" href="https://www.instagram.com/frida.olm/" target="_blank" rel="noopener noreferrer" aria-label="Instagram: @frida.olm">
-              <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.4.6.2 1 .5 1.5 1 .5.5.8.9 1 1.5.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.4 2.3-.2.6-.5 1-1 1.5-.5.5-.9.8-1.5 1-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.4-.6-.2-1-.5-1.5-1-.5-.5-.8-.9-1-1.5-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.4-2.3.2-.6.5-1 1-1.5.5-.5.9-.8 1.5-1 .4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.7.2-2.1.4-.5.2-.8.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.7.4 2.1.2.5.4.8.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.8-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.8-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.3-.1-1.7-.1-4.8-.1zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm5.4-2.9a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+
+            <a
+              class="ig-btn"
+              href="https://www.instagram.com/frida.olm/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram de Frida Olmos"
+            >
               @frida.olm
             </a>
           </article>
 
           <!-- Secretario de Difusión y Medios -->
+
           <article class="team-card reveal">
             <div class="team-photo">
-              <img src="assets/img/equipo/david-barrientos.jpg" alt="Fotografía de David Barrientos" width="400" height="400" loading="lazy">
+              <img
+                src="assets/img/equipo/david-barrientos.jpg"
+                alt="Fotografía de David Barrientos"
+                width="400"
+                height="400"
+                loading="lazy"
+              >
             </div>
+
             <span class="role">Secretario de Difusión y Medios</span>
             <h3>David Barrientos</h3>
             <p class="career">Horticultura</p>
-            <a class="ig-btn" href="https://www.instagram.com/by_d_a_v_i_d/" target="_blank" rel="noopener noreferrer" aria-label="Instagram: @by_d_a_v_i_d">
-              <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.4.6.2 1 .5 1.5 1 .5.5.8.9 1 1.5.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.4 2.3-.2.6-.5 1-1 1.5-.5.5-.9.8-1.5 1-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.4-.6-.2-1-.5-1.5-1-.5-.5-.8-.9-1-1.5-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.4-2.3.2-.6.5-1 1-1.5.5-.5.9-.8 1.5-1 .4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.7.2-2.1.4-.5.2-.8.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.7.4 2.1.2.5.4.8.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.8-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.8-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.3-.1-1.7-.1-4.8-.1zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm5.4-2.9a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+
+            <a
+              class="ig-btn"
+              href="https://www.instagram.com/by_d_a_v_i_d/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Instagram de David Barrientos"
+            >
               @by_d_a_v_i_d
             </a>
           </article>
@@ -231,112 +627,374 @@
       </div>
     </section>
 
-<!-- ===================== PROPUESTAS ===================== -->
-<section class="section section-alt" id="propuestas" aria-labelledby="propuestas-title">
-  <div class="container">
-    <header class="section-head reveal">
-      <span class="eyebrow">Propuestas</span>
-      <h2 id="propuestas-title">Propuestas para nuestra comunidad</h2>
-      <p>Acciones enfocadas en fortalecer la organización, la transparencia, la participación, el deporte y la comunicación de nuestra comunidad estudiantil.</p>
-    </header>
+    <!-- ===================== PROPUESTAS ===================== -->
 
-            <div class="proposal-tabs" role="tablist" aria-label="Propuestas por integrante">
-          <button class="tab-btn" id="proposalTab-xitlally" role="tab" aria-selected="false" data-tab="xitlally" type="button">Xitlally Suarez</button>
-          <button class="tab-btn" id="proposalTab-mauro" role="tab" aria-selected="false" data-tab="mauro" type="button">Mauro Cervantes</button>
-          <button class="tab-btn" id="proposalTab-gabriela" role="tab" aria-selected="false" data-tab="gabriela" type="button">Gabriela Cortes</button>
-          <button class="tab-btn" id="proposalTab-frida" role="tab" aria-selected="false" data-tab="frida" type="button">Frida Olmos</button>
-          <button class="tab-btn" id="proposalTab-fabian" role="tab" aria-selected="false" data-tab="fabian" type="button">Fabián Sánchez</button>
-          <button class="tab-btn" id="proposalTab-alejandra" role="tab" aria-selected="false" data-tab="alejandra" type="button">Alejandra Dominguez</button>
-          <button class="tab-btn" id="proposalTab-johana" role="tab" aria-selected="false" data-tab="johana" type="button">Johana Rojas</button>
-          <button class="tab-btn" id="proposalTab-david" role="tab" aria-selected="false" data-tab="david" type="button">David Barrientos</button>
+    <section
+      class="section section-alt"
+      id="propuestas"
+      aria-labelledby="propuestas-title"
+    >
+      <div class="container">
+
+        <header class="section-head reveal">
+          <span class="eyebrow">Propuestas</span>
+
+          <h2 id="propuestas-title">
+            Propuestas para nuestra comunidad
+          </h2>
+
+          <p>
+            Selecciona a cada integrante para conocer las propuestas
+            correspondientes a su cargo.
+          </p>
+        </header>
+
+        <div
+          class="proposal-tabs"
+          role="tablist"
+          aria-label="Propuestas por integrante"
+        >
+
+          <button
+            class="tab-btn active"
+            id="proposalTab-xitlally"
+            role="tab"
+            aria-selected="true"
+            aria-controls="proposalPanel"
+            data-tab="xitlally"
+            type="button"
+          >
+            <span>Xitlally Suarez</span>
+            <small>Presidenta</small>
+          </button>
+
+          <button
+            class="tab-btn"
+            id="proposalTab-mauro"
+            role="tab"
+            aria-selected="false"
+            aria-controls="proposalPanel"
+            data-tab="mauro"
+            type="button"
+          >
+            <span>Mauro Cervantes</span>
+            <small>Vicepresidente</small>
+          </button>
+
+          <button
+            class="tab-btn"
+            id="proposalTab-gabriela"
+            role="tab"
+            aria-selected="false"
+            aria-controls="proposalPanel"
+            data-tab="gabriela"
+            type="button"
+          >
+            <span>Gabriela Cortes</span>
+            <small>Secretaria General</small>
+          </button>
+
+          <button
+            class="tab-btn"
+            id="proposalTab-frida"
+            role="tab"
+            aria-selected="false"
+            aria-controls="proposalPanel"
+            data-tab="frida"
+            type="button"
+          >
+            <span>Frida Olmos</span>
+            <small>Secretaria Académica</small>
+          </button>
+
+          <button
+            class="tab-btn"
+            id="proposalTab-fabian"
+            role="tab"
+            aria-selected="false"
+            aria-controls="proposalPanel"
+            data-tab="fabian"
+            type="button"
+          >
+            <span>Fabián Sánchez</span>
+            <small>Secretario de Deportes</small>
+          </button>
+
+          <button
+            class="tab-btn"
+            id="proposalTab-alejandra"
+            role="tab"
+            aria-selected="false"
+            aria-controls="proposalPanel"
+            data-tab="alejandra"
+            type="button"
+          >
+            <span>Alejandra Dominguez</span>
+            <small>Secretaria de Cultura</small>
+          </button>
+
+          <button
+            class="tab-btn"
+            id="proposalTab-johana"
+            role="tab"
+            aria-selected="false"
+            aria-controls="proposalPanel"
+            data-tab="johana"
+            type="button"
+          >
+            <span>Johana Rojas</span>
+            <small>Tesorera</small>
+          </button>
+
+          <button
+            class="tab-btn"
+            id="proposalTab-david"
+            role="tab"
+            aria-selected="false"
+            aria-controls="proposalPanel"
+            data-tab="david"
+            type="button"
+          >
+            <span>David Barrientos</span>
+            <small>Secretario de Difusión y Medios</small>
+          </button>
+
         </div>
 
-        <div class="proposal-panel" id="proposalPanel" role="tabpanel" aria-labelledby="proposalTab-xitlally">
-          <div class="proposal-layout" id="proposalPanelContent">
+        <div
+          class="proposal-panel"
+          id="proposalPanel"
+          role="tabpanel"
+          aria-labelledby="proposalTab-xitlally"
+          tabindex="0"
+        >
+          <div
+            class="proposal-layout"
+            id="proposalPanelContent"
+          >
+
             <aside class="proposal-member">
-              <div class="team-photo">
-                <img src="assets/img/equipo/xitlally-suarez.jpg" alt="Fotografía de Xitlally Suarez" width="400" height="400">
+
+              <div class="proposal-member-photo">
+                <img
+                  src="assets/img/equipo/xitlally-suarez.jpg"
+                  alt="Fotografía de Xitlally Suarez"
+                  width="400"
+                  height="520"
+                >
               </div>
-              <h3>Xitlally Suarez</h3>
+
               <span class="role">Presidenta</span>
+              <h3>Xitlally Suarez</h3>
               <p class="career">Fitotecnia</p>
+
             </aside>
+
             <div class="proposal-list-wrap">
-              <h3 class="proposal-list-title">Propuestas</h3>
+
+              <h3 class="proposal-list-title">
+                Propuestas
+              </h3>
+
               <ul class="proposal-list">
-                <li>Representar a los estudiantes ante las autoridades.</li>
-                <li>Canal directo y buzón de propuestas.</li>
-                <li>Convenios y apoyos con instituciones.</li>
-                <li>Seguimiento puntual a las demandas del estudiantado.</li>
+                <li>
+                  Representar a los estudiantes ante las autoridades.
+                </li>
+
+                <li>
+                  Mantener un canal directo para escuchar propuestas.
+                </li>
+
+                <li>
+                  Gestionar convenios y apoyos con instituciones.
+                </li>
+
+                <li>
+                  Dar seguimiento a las necesidades del estudiantado.
+                </li>
               </ul>
+
             </div>
           </div>
         </div>
-  </div>
-</section>
+
+      </div>
+    </section>
 
     <!-- ===================== CONTACTO ===================== -->
-    <section class="section" id="contacto" aria-labelledby="contacto-title">
+
+    <section
+      class="section"
+      id="contacto"
+      aria-labelledby="contacto-title"
+    >
       <div class="container contact-grid">
+
         <div class="contact-intro reveal">
           <span class="eyebrow">Contacto</span>
-          <h2 id="contacto-title">Hablemos de tus ideas</h2>
-          <p>¿Tienes una propuesta, una duda o una iniciativa para nuestra escuela? Escríbenos por Instagram. Cada mensaje cuenta y cada idea suma.</p>
-          <a class="btn btn-primary" href="https://www.instagram.com/entre.sierras.y.volcanes/" target="_blank" rel="noopener noreferrer">
-            <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.4.6.2 1 .5 1.5 1 .5.5.8.9 1 1.5.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.4 2.3-.2.6-.5 1-1 1.5-.5.5-.9.8-1.5 1-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.4-.6-.2-1-.5-1.5-1-.5-.5-.8-.9-1-1.5-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.4-2.3.2-.6.5-1 1-1.5.5-.5.9-.8 1.5-1 .4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.7.2-2.1.4-.5.2-.8.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.7.4 2.1.2.5.4.8.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.8-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.8-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.3-.1-1.7-.1-4.8-.1zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm5.4-2.9a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+
+          <h2 id="contacto-title">
+            Hablemos de tus ideas
+          </h2>
+
+          <p>
+            ¿Tienes una propuesta, una duda o una iniciativa para nuestra
+            escuela? Escríbenos por Instagram. Cada mensaje cuenta y cada
+            idea suma.
+          </p>
+
+          <a
+            class="btn btn-primary"
+            href="https://www.instagram.com/entre.sierras.y.volcanes/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Escríbenos por Instagram
           </a>
-          <p class="contact-note">También puedes contactar a cualquier integrante desde su tarjeta en la sección <a href="#equipo">Nuestro equipo</a>.</p>
+
+          <p class="contact-note">
+            También puedes contactar a cualquier integrante desde su
+            tarjeta en la sección
+            <a href="#equipo">Nuestro equipo</a>.
+          </p>
         </div>
 
         <div class="contact-cards">
+
           <article class="contact-card reveal">
             <span class="contact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle
+                  cx="17.2"
+                  cy="6.8"
+                  r="1.2"
+                  fill="currentColor"
+                  stroke="none"
+                ></circle>
+              </svg>
             </span>
+
             <div>
               <h3>Redes sociales</h3>
-              <p>Síguenos en nuestra cuenta oficial de Instagram para conocer actividades, avisos y propuestas de la planilla.</p>
-              <a href="https://www.instagram.com/entre.sierras.y.volcanes/" target="_blank" rel="noopener noreferrer">@entre.sierras.y.volcanes</a>
+
+              <p>
+                Síguenos en nuestra cuenta oficial para conocer actividades,
+                avisos y propuestas de la planilla.
+              </p>
+
+              <a
+                href="https://www.instagram.com/entre.sierras.y.volcanes/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                @entre.sierras.y.volcanes
+              </a>
             </div>
           </article>
 
           <article class="contact-card reveal">
             <span class="contact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.6 1 1.5 1 2.5h6c0-1 .3-1.9 1-2.5A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M9 18h6"></path>
+                <path d="M10 21h4"></path>
+                <path d="M12 3a6 6 0 0 0-4 10.5c.7.6 1 1.5 1 2.5h6c0-1 .3-1.9 1-2.5A6 6 0 0 0 12 3z"></path>
+              </svg>
             </span>
+
             <div>
               <h3>Buzón de propuestas</h3>
-              <p>Comparte tus ideas para mejorar nuestra escuela. Tu voz construye la planilla.</p>
-              <a href="https://www.instagram.com/entre.sierras.y.volcanes/" target="_blank" rel="noopener noreferrer">Enviar una propuesta</a>
+
+              <p>
+                Comparte tus ideas para mejorar nuestra escuela. Tu voz
+                construye la planilla.
+              </p>
+
+              <a
+                href="https://www.instagram.com/entre.sierras.y.volcanes/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Enviar una propuesta
+              </a>
             </div>
           </article>
 
           <article class="contact-card reveal">
             <span class="contact-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10"/><path d="M19 21V10"/><path d="M9 21V10"/><path d="M15 21V10"/><path d="M12 3 21 8H3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M3 21h18"></path>
+                <path d="M5 21V10"></path>
+                <path d="M19 21V10"></path>
+                <path d="M9 21V10"></path>
+                <path d="M15 21V10"></path>
+                <path d="M12 3 21 8H3z"></path>
+              </svg>
             </span>
+
             <div>
               <h3>AEEP-UACh</h3>
-              <p>Planilla estudiantil <strong>Entre Sierras y Volcanes</strong> · Periodo 2026-2027.</p>
+
+              <p>
+                Planilla estudiantil
+                <strong>Entre Sierras y Volcanes</strong>.
+                Periodo 2026-2027.
+              </p>
             </div>
           </article>
+
         </div>
       </div>
     </section>
 
   </main>
 
-  <!-- ===================== PIE ===================== -->
+  <!-- ===================== PIE DE PÁGINA ===================== -->
+
   <footer class="site-footer">
+
     <div class="container footer-grid">
+
       <div class="footer-brand">
-        <img src="assets/img/logo-oficial.png" alt="" width="64" height="64" loading="lazy">
+        <img
+          src="assets/img/logo-oficial.png"
+          alt="Logotipo de Entre Sierras y Volcanes"
+          width="64"
+          height="64"
+          loading="lazy"
+        >
+
         <div>
           <strong>Entre Sierras y Volcanes</strong>
-          <p>“Sierras que nos dan raíces, volcanes que nos dan fuerza”.</p>
+
+          <p>
+            “Sierras que nos dan raíces, volcanes que nos dan fuerza”.
+          </p>
         </div>
       </div>
+
       <div>
         <h3>Navegación</h3>
         <a href="#inicio">Inicio</a>
@@ -344,21 +1002,45 @@
         <a href="#propuestas">Propuestas</a>
         <a href="#contacto">Contacto</a>
       </div>
+
       <div>
         <h3>AEEP-UACh</h3>
         <p>Planilla estudiantil</p>
         <p>Periodo 2026-2027</p>
-        <a href="https://www.instagram.com/entre.sierras.y.volcanes/" target="_blank" rel="noopener noreferrer">Instagram oficial</a>
+
+        <a
+          href="https://www.instagram.com/entre.sierras.y.volcanes/"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Instagram oficial
+        </a>
       </div>
+
     </div>
+
     <div class="container footer-bottom">
-      <p>© <span id="year">2026</span> Entre Sierras y Volcanes · AEEP-UACh</p>
-      <p>Hecho con compromiso por y para el estudiantado.</p>
+      <p>
+        © <span id="year">2026</span>
+        Entre Sierras y Volcanes · AEEP-UACh
+      </p>
+
+      <p>
+        Hecho con compromiso por y para el estudiantado.
+      </p>
     </div>
+
   </footer>
 
-  <button class="to-top" id="toTop" aria-label="Volver arriba">↑</button>
+  <button
+    class="to-top"
+    id="toTop"
+    type="button"
+    aria-label="Volver arriba"
+  >
+    ↑
+  </button>
 
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=5"></script>
 </body>
 </html>
