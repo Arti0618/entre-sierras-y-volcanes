@@ -49,7 +49,8 @@ Sitio web oficial de la planilla estudiantil **Entre Sierras y Volcanes** de
 | Secretario de Deportes | Fabián Sánchez | Fitotecnia | [@fabian_sz_](https://www.instagram.com/fabian_sz_/) |
 | Secretaria de Cultura | Alejandra Dominguez | Preparatoria Agrícola | [@dominguezz.al](https://www.instagram.com/dominguezz.al/) |
 | Secretaria Académica | Frida Olmos | Fitotecnia | [@frida.olm](https://www.instagram.com/frida.olm/) |
-| Secretario de Difusión y Medios | David Barrientos | Horticultura | ⏳ Por verificar |
+| Secretario de Difusión y Medios | David Barrientos | Horticultura | [@by_d_a_v_i_d](https://www.instagram.com/by_d_a_v_i_d/) |
+
 
 > **Nota:** en el cartel de la planilla aparecen posibles cuentas para Mauro
 > (`J_bal64`) y David (`by_d_a_v_i_d`). No se incluyeron como enlaces porque
