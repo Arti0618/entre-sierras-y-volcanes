@@ -49,11 +49,122 @@
     rel="stylesheet"
   >
 
-  <link rel="stylesheet" href="css/styles.css?v=5">
+  <link rel="stylesheet" href="css/styles.css?v=6">
 
-  <!-- Optimización móvil de la sección Propuestas -->
   <style>
+    /* =====================================================
+       OPTIMIZACIÓN PARA CELULARES
+       ===================================================== */
+
     @media (max-width: 768px) {
+
+      /* ================= EQUIPO EN DOS COLUMNAS ================= */
+
+      #equipo .team-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        align-items: stretch;
+      }
+
+      #equipo .team-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        min-width: 0;
+        height: 100%;
+        padding: 0 0 14px;
+
+        overflow: hidden;
+        text-align: center;
+        border-radius: 14px;
+      }
+
+      #equipo .team-photo {
+        width: 100%;
+        height: 210px;
+        margin: 0 0 12px;
+
+        overflow: hidden;
+        border-radius: 14px 14px 0 0;
+      }
+
+      #equipo .team-photo img {
+        display: block;
+        width: 100%;
+        height: 100%;
+
+        object-fit: cover;
+        object-position: center;
+
+        border-radius: 0;
+      }
+
+      #equipo .team-card .role {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        max-width: calc(100% - 16px);
+        min-height: 31px;
+
+        margin: 0 8px 8px;
+        padding: 5px 8px;
+
+        font-size: 0.62rem;
+        line-height: 1.15;
+        text-align: center;
+        white-space: normal;
+      }
+
+      #equipo .team-card h3 {
+        margin: 0 8px 5px;
+
+        font-size: 1rem;
+        line-height: 1.15;
+        text-align: center;
+
+        overflow-wrap: anywhere;
+      }
+
+      #equipo .team-card .career {
+        margin: 0 8px 10px;
+
+        font-size: 0.82rem;
+        line-height: 1.2;
+      }
+
+      #equipo .team-card .ig-btn {
+        width: calc(100% - 20px);
+        min-width: 0;
+
+        margin: auto 10px 0;
+        padding: 7px 5px;
+
+        font-size: 0.72rem;
+        line-height: 1.15;
+
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      #equipo .section-head {
+        margin-bottom: 28px;
+      }
+
+      #equipo .section-head h2 {
+        font-size: clamp(1.8rem, 8vw, 2.4rem);
+      }
+
+      #equipo .section-head p {
+        font-size: 1rem;
+        line-height: 1.6;
+      }
+
+      /* ================= PROPUESTAS EN CELULAR ================= */
+
       #propuestas,
       #propuestas .container {
         overflow: visible;
@@ -94,9 +205,12 @@
 
       .proposal-tabs .tab-btn {
         flex: 0 0 auto;
+
         min-width: 145px;
         max-width: 180px;
+
         padding: 9px 13px;
+
         line-height: 1.15;
         white-space: normal;
         scroll-snap-align: center;
@@ -104,13 +218,16 @@
 
       .proposal-tabs .tab-btn span {
         display: block;
+
         font-size: 0.88rem;
         font-weight: 700;
       }
 
       .proposal-tabs .tab-btn small {
         display: block;
+
         margin-top: 4px;
+
         font-size: 0.65rem;
         font-weight: 700;
         line-height: 1.15;
@@ -134,17 +251,22 @@
       .proposal-member-photo {
         width: 145px;
         height: 185px;
+
         margin: 0 auto 12px;
+
         overflow: hidden;
         border-radius: 12px;
       }
 
       .proposal-member-photo img {
         display: block;
+
         width: 100%;
         height: 100%;
+
         object-fit: cover;
         object-position: center;
+
         border-radius: 12px;
       }
 
@@ -167,6 +289,34 @@
 
       .proposal-list li {
         margin-bottom: 12px;
+      }
+    }
+
+    /* Ajustes para celulares de menos de 380 px */
+
+    @media (max-width: 380px) {
+      #equipo .team-grid {
+        gap: 8px;
+      }
+
+      #equipo .team-photo {
+        height: 185px;
+      }
+
+      #equipo .team-card h3 {
+        font-size: 0.9rem;
+      }
+
+      #equipo .team-card .career {
+        font-size: 0.75rem;
+      }
+
+      #equipo .team-card .ig-btn {
+        font-size: 0.64rem;
+      }
+
+      #equipo .team-card .role {
+        font-size: 0.56rem;
       }
     }
   </style>
@@ -272,21 +422,6 @@
 
           <a class="btn btn-primary" href="#equipo">
             Conoce al equipo
-
-            <svg
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-              focusable="false"
-            >
-              <path
-                d="M5 12h14M13 6l6 6-6 6"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              ></path>
-            </svg>
           </a>
 
           <a class="btn btn-ghost" href="#propuestas">
@@ -320,6 +455,7 @@
 
           <div>
             <h2>Raíces</h2>
+
             <p>
               Identidad y pertenencia por nuestra escuela y nuestra comunidad.
             </p>
@@ -342,6 +478,7 @@
 
           <div>
             <h2>Fuerza</h2>
+
             <p>
               Energía y compromiso para transformar ideas en acciones.
             </p>
@@ -365,6 +502,7 @@
 
           <div>
             <h2>Compromiso</h2>
+
             <p>
               Trabajo transparente y cercano durante todo el periodo.
             </p>
@@ -374,7 +512,7 @@
       </div>
     </section>
 
-    <!-- ===================== NUESTRO EQUIPO ===================== -->
+    <!-- ===================== EQUIPO ===================== -->
 
     <section
       class="section"
@@ -399,7 +537,7 @@
 
         <div class="team-grid">
 
-          <!-- Presidenta -->
+          <!-- Xitlally -->
 
           <article class="team-card reveal">
             <div class="team-photo">
@@ -407,7 +545,7 @@
                 src="assets/img/equipo/xitlally-suarez.jpg"
                 alt="Fotografía de Xitlally Suarez"
                 width="400"
-                height="400"
+                height="500"
                 loading="lazy"
               >
             </div>
@@ -427,7 +565,7 @@
             </a>
           </article>
 
-          <!-- Vicepresidente -->
+          <!-- Mauro -->
 
           <article class="team-card reveal">
             <div class="team-photo">
@@ -435,7 +573,7 @@
                 src="assets/img/equipo/mauro-cervantes.jpg"
                 alt="Fotografía de Mauro Cervantes"
                 width="400"
-                height="400"
+                height="500"
                 loading="lazy"
               >
             </div>
@@ -455,7 +593,7 @@
             </a>
           </article>
 
-          <!-- Secretaria General -->
+          <!-- Gabriela -->
 
           <article class="team-card reveal">
             <div class="team-photo">
@@ -463,7 +601,7 @@
                 src="assets/img/equipo/gabriela-cortes.jpg"
                 alt="Fotografía de Gabriela Cortes"
                 width="400"
-                height="400"
+                height="500"
                 loading="lazy"
               >
             </div>
@@ -483,7 +621,7 @@
             </a>
           </article>
 
-          <!-- Tesorera -->
+          <!-- Johana -->
 
           <article class="team-card reveal">
             <div class="team-photo">
@@ -491,7 +629,7 @@
                 src="assets/img/equipo/johana-rojas.jpg"
                 alt="Fotografía de Johana Rojas"
                 width="400"
-                height="400"
+                height="500"
                 loading="lazy"
               >
             </div>
@@ -511,7 +649,7 @@
             </a>
           </article>
 
-          <!-- Secretario de Deportes -->
+          <!-- Fabián -->
 
           <article class="team-card reveal">
             <div class="team-photo">
@@ -519,7 +657,7 @@
                 src="assets/img/equipo/fabian-sanchez.jpg"
                 alt="Fotografía de Fabián Sánchez"
                 width="400"
-                height="400"
+                height="500"
                 loading="lazy"
               >
             </div>
@@ -539,7 +677,7 @@
             </a>
           </article>
 
-          <!-- Secretaria de Cultura -->
+          <!-- Alejandra -->
 
           <article class="team-card reveal">
             <div class="team-photo">
@@ -547,7 +685,7 @@
                 src="assets/img/equipo/alejandra-dominguez.jpg"
                 alt="Fotografía de Alejandra Dominguez"
                 width="400"
-                height="400"
+                height="500"
                 loading="lazy"
               >
             </div>
@@ -567,7 +705,7 @@
             </a>
           </article>
 
-          <!-- Secretaria Académica -->
+          <!-- Frida -->
 
           <article class="team-card reveal">
             <div class="team-photo">
@@ -575,7 +713,7 @@
                 src="assets/img/equipo/frida-olmos.jpg"
                 alt="Fotografía de Frida Olmos"
                 width="400"
-                height="400"
+                height="500"
                 loading="lazy"
               >
             </div>
@@ -595,7 +733,7 @@
             </a>
           </article>
 
-          <!-- Secretario de Difusión y Medios -->
+          <!-- David -->
 
           <article class="team-card reveal">
             <div class="team-photo">
@@ -603,7 +741,7 @@
                 src="assets/img/equipo/david-barrientos.jpg"
                 alt="Fotografía de David Barrientos"
                 width="400"
-                height="400"
+                height="500"
                 loading="lazy"
               >
             </div>
@@ -862,27 +1000,6 @@
         <div class="contact-cards">
 
           <article class="contact-card reveal">
-            <span class="contact-icon" aria-hidden="true">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
-                <circle cx="12" cy="12" r="4"></circle>
-                <circle
-                  cx="17.2"
-                  cy="6.8"
-                  r="1.2"
-                  fill="currentColor"
-                  stroke="none"
-                ></circle>
-              </svg>
-            </span>
-
             <div>
               <h3>Redes sociales</h3>
 
@@ -902,21 +1019,6 @@
           </article>
 
           <article class="contact-card reveal">
-            <span class="contact-icon" aria-hidden="true">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M9 18h6"></path>
-                <path d="M10 21h4"></path>
-                <path d="M12 3a6 6 0 0 0-4 10.5c.7.6 1 1.5 1 2.5h6c0-1 .3-1.9 1-2.5A6 6 0 0 0 12 3z"></path>
-              </svg>
-            </span>
-
             <div>
               <h3>Buzón de propuestas</h3>
 
@@ -936,24 +1038,6 @@
           </article>
 
           <article class="contact-card reveal">
-            <span class="contact-icon" aria-hidden="true">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.8"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M3 21h18"></path>
-                <path d="M5 21V10"></path>
-                <path d="M19 21V10"></path>
-                <path d="M9 21V10"></path>
-                <path d="M15 21V10"></path>
-                <path d="M12 3 21 8H3z"></path>
-              </svg>
-            </span>
-
             <div>
               <h3>AEEP-UACh</h3>
 
@@ -1041,6 +1125,6 @@
     ↑
   </button>
 
-  <script src="js/main.js?v=5"></script>
+  <script src="js/main.js?v=6"></script>
 </body>
 </html>
