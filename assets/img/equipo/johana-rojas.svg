@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Fotografia de Johana Rojas pendiente de agregar">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14476f"/>
+      <stop offset="1" stop-color="#17b3c2"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <circle cx="200" cy="185" r="118" fill="#ffffff" opacity="0.10"/>
+  <path d="M0 330 L95 245 L165 305 L235 235 L330 320 L400 270 L400 400 L0 400 Z" fill="#ffffff" opacity="0.12"/>
+  <path d="M0 365 L120 300 L200 350 L290 290 L400 355 L400 400 L0 400 Z" fill="#ffffff" opacity="0.10"/>
+  <text x="200" y="222" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-size="112" font-weight="800" letter-spacing="2" fill="#ffffff" opacity="0.95">JR</text>
+  <text x="200" y="292" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="3" fill="#ffffff" opacity="0.78">FOTO POR AGREGAR</text>
+</svg>

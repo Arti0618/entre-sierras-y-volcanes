@@ -3,321 +3,408 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Entre Sierras y Volcanes - Proyecto escolar sobre la geografía, flora, fauna y turismo de las zonas de sierras y volcanes.">
-  <title>Entre Sierras y Volcanes</title>
+  <meta name="description" content="Planilla estudiantil Entre Sierras y Volcanes de AEEP-UACh, periodo 2026-2027. Conoce a nuestro equipo y nuestras propuestas.">
+  <meta name="theme-color" content="#e9f3fb">
+  <meta property="og:title" content="Entre Sierras y Volcanes | AEEP-UACh 2026-2027">
+  <meta property="og:description" content="Sierras que nos dan raíces, volcanes que nos dan fuerza. Planilla estudiantil AEEP-UACh, periodo 2026-2027.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/logo.svg">
+  <title>Entre Sierras y Volcanes | Planilla AEEP-UACh 2026-2027</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
+  <a class="skip-link" href="#equipo">Saltar al contenido principal</a>
+
   <!-- ===================== ENCABEZADO ===================== -->
-  <header class="header" id="inicio">
-    <div class="nav-container">
-      <a href="#inicio" class="logo">🏔️ Entre Sierras y Volcanes</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio">
+        <img class="brand-logo" src="assets/img/logo.svg" alt="" width="48" height="48">
+        <span class="brand-text">
+          <strong>Entre Sierras y Volcanes</strong>
+          <small>AEEP-UACh · 2026-2027</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menú de navegación">
         <span></span><span></span><span></span>
       </button>
-      <nav class="nav" id="navMenu">
+
+      <nav class="nav" id="navMenu" aria-label="Navegación principal">
         <a href="#inicio">Inicio</a>
-        <a href="#sierras">Sierras</a>
-        <a href="#volcanes">Volcanes</a>
-        <a href="#fauna-flora">Fauna y Flora</a>
-        <a href="#galeria">Galería</a>
-        <a href="#conclusiones">Conclusiones</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#propuestas">Propuestas</a>
+        <a href="#contacto">Contacto</a>
+        <a class="nav-cta" href="#equipo">Conócenos</a>
       </nav>
     </div>
   </header>
 
-  <!-- ===================== PORTADA ===================== -->
-  <section class="hero">
-    <div class="hero-content">
-      <h1>Entre Sierras y Volcanes</h1>
-      <p class="hero-subtitle">Un viaje por la geografía, la naturaleza y la historia de la tierra</p>
-      <a href="#sierras" class="btn">Descubrir más</a>
-    </div>
-  </section>
+  <main id="inicio">
 
-  <main>
+    <!-- ===================== PORTADA ===================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow hero-glow--one" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow--two" aria-hidden="true"></div>
 
-    <!-- ===================== INTRODUCCIÓN ===================== -->
-    <section class="section" id="introduccion">
-      <div class="container">
-        <h2 class="section-title">Introducción</h2>
-        <p class="lead">
-          La superficie de la Tierra es el resultado de un constante proceso geológico:
-          la acción de las fuerzas internas levanta montañas y despierta volcanes,
-          mientras la erosión los esculpe con el paso de millones de años.
-          Este proyecto explora las diferencias y similitudes entre
-          <strong>sierras</strong> y <strong>volcanes</strong>, dos formaciones
-          que marcan el paisaje y la vida de quienes habitan cerca de ellas.
-        </p>
-        <div class="cards">
-          <article class="card">
-            <h3>⛰️ ¿Qué es una sierra?</h3>
-            <p>
-              Es un sistema montañoso formado por una sucesión de crestas y
-              valles, generalmente producto de fuerzas tectónicas y de la
-              erosión del agua y el viento a lo largo de miles de años.
-            </p>
-          </article>
-          <article class="card">
-            <h3>🌋 ¿Qué es un volcán?</h3>
-            <p>
-              Es una abertura en la corteza terrestre por donde salen a la
-              superficie materiales fundidos (magma), cenizas y gases.
-              Cuando se enfría, el material forma nuevas rocas.
-            </p>
-          </article>
-          <article class="card">
-            <h3>🌍 ¿Por qué estudiarlos?</h3>
-            <p>
-              Comprender estas formaciones nos ayuda a entender los terremotos,
-              la fertilidad del suelo, los recursos naturales y los riesgos
-              a los que están expuestas las comunidades.
-            </p>
-          </article>
+      <div class="container hero-inner">
+        <span class="period-badge">AEEP-UACh · Periodo 2026-2027</span>
+
+        <img class="hero-logo" src="assets/img/logo.svg" alt="Emblema de la planilla Entre Sierras y Volcanes" width="220" height="220">
+
+        <h1 id="hero-title">Entre Sierras y Volcanes</h1>
+        <p class="hero-kicker">Planilla estudiantil · AEEP-UACh</p>
+        <p class="hero-motto">“Sierras que nos dan raíces, volcanes que nos dan fuerza”</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#equipo">
+            Conoce al equipo
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#propuestas">Nuestras propuestas</a>
         </div>
       </div>
     </section>
 
-    <!-- ===================== SIERRAS ===================== -->
-    <section class="section section-alt" id="sierras">
-      <div class="container">
-        <h2 class="section-title">Las Sierras</h2>
-        <div class="split">
+    <!-- ===================== VALORES ===================== -->
+    <section class="values" aria-label="Nuestros valores">
+      <div class="container values-grid">
+        <article class="value-item reveal">
+          <span class="value-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-7"/><path d="M12 14c0-4-3-6-7-6 0 4 3 6 7 6z"/><path d="M12 14c0-4 3-6 7-6 0 4-3 6-7 6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
           <div>
-            <h3>Formación</h3>
-            <p>
-              Las sierras se forman cuando las placas tectónicas chocan y
-              comprimen la corteza terrestre, plegándola hacia arriba.
-              A este proceso se le llama <strong>orogénesis</strong>.
-              Con el tiempo, el hielo, el agua y el viento desgastan las
-              rocas y dibujan los valles que hoy podemos recorrer.
-            </p>
-            <h3>Características</h3>
-            <ul class="list">
-              <li>Alturas variables, desde cientos hasta miles de metros.</li>
-              <li>Clima más frío a medida que se gana altura.</li>
-              <li>Escorrentía de agua que forma ríos y arroyos.</li>
-              <li>Biodiversidad adaptada a laderas y pendientes.</li>
-            </ul>
+            <h2>Raíces</h2>
+            <p>Identidad y pertenencia por nuestra escuela y nuestra comunidad.</p>
           </div>
-          <aside class="info-box">
-            <h4>Dato curioso</h4>
-            <p>
-              En las sierras, cada 100 metros de altura la temperatura
-              desciende aproximadamente 0.6 °C. Por eso, en la cima siempre
-              hace más frío que al pie del monte.
-            </p>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================== VOLCANES ===================== -->
-    <section class="section" id="volcanes">
-      <div class="container">
-        <h2 class="section-title">Los Volcanes</h2>
-        <div class="split split-reverse">
+        </article>
+        <article class="value-item reveal">
+          <span class="value-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3s5 4.5 5 9a5 5 0 0 1-10 0c0-2 1-3.5 2-5 .5 1.5 1.5 2 2 2 0-2 1-4 1-6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
           <div>
-            <h3>Formación</h3>
-            <p>
-              El magma, roca fundida que se acumula bajo la superficie,
-              asciende por grietas de la corteza. Al salir al exterior se
-              llama <strong>lava</strong>, y con ella salen cenizas y gases.
-              Con el tiempo, el material se acumula y forma el cono volcánico.
-            </p>
-            <h3>Tipos de erupción</h3>
-            <ul class="list">
-              <li><strong>Explosiva:</strong> lanza cenizas y rocas a gran altura.</li>
-              <li><strong>Efusiva:</strong> la lava fluye de forma tranquila.</li>
-              <li><strong>Fisural:</strong> sale por grietas largas del terreno.</li>
-            </ul>
+            <h2>Fuerza</h2>
+            <p>Energía y compromiso para transformar ideas en acciones.</p>
           </div>
-          <aside class="info-box info-box-warn">
-            <h4>⚠️ ¿Sabías que...?</h4>
-            <p>
-              La ceniza volcánica hace que la tierra sea muy fértil.
-              Por eso, muchas comunidades cultivan cerca de volcanes
-              aunque conozcan sus riesgos.
-            </p>
-          </aside>
-        </div>
-
-        <div class="table-wrap">
-          <h3 class="table-title">Comparación rápida</h3>
-          <table class="table">
-            <thead>
-              <tr>
-                <th>Aspecto</th>
-                <th>Sierra</th>
-                <th>Volcán</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Origen</td>
-                <td>Pliegues tectónicos + erosión</td>
-                <td>Erupción de magma</td>
-              </tr>
-              <tr>
-                <td>Forma</td>
-                <td>Crestas alargadas</td>
-                <td>Cono o escudo</td>
-              </tr>
-              <tr>
-                <td>Actividad</td>
-                <td>Geológicamente estable</td>
-                <td>Puede reactivarse</td>
-              </tr>
-              <tr>
-                <td>Suelo</td>
-                <td>Rocoso, variable</td>
-                <td>Muy fértil por cenizas</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+        </article>
+        <article class="value-item reveal">
+          <span class="value-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="m9 12 2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <div>
+            <h2>Compromiso</h2>
+            <p>Trabajo transparente y cercano, todos los días del periodo.</p>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- ===================== FAUNA Y FLORA ===================== -->
-    <section class="section section-alt" id="fauna-flora">
+    <!-- ===================== NUESTRO EQUIPO ===================== -->
+    <section class="section" id="equipo" aria-labelledby="equipo-title">
       <div class="container">
-        <h2 class="section-title">Fauna y Flora</h2>
-        <p class="lead">
-          Cada altura y cada tipo de suelo concentra especies distintas.
-          En las laderas de las sierras viven plantas resistentes al frío,
-          mientras las tierras volcánicas favorecen bosques exuberantes.
-        </p>
-        <div class="cards">
-          <article class="card">
-            <h3>🌿 Flora</h3>
-            <ul class="list">
-              <li>Pastizales y arbustos en laderas secas.</li>
-              <li>Coníferas en las zonas altas y frías.</li>
-              <li>Helechos y musgos en bosques húmedos.</li>
-              <li>Liquenes colonizan las rocas volcánicas.</li>
-            </ul>
+        <header class="section-head reveal">
+          <span class="eyebrow">Nuestro equipo</span>
+          <h2 id="equipo-title">Las personas detrás de la planilla</h2>
+          <p>Un equipo multidisciplinario de estudiantes comprometidos con representar y acompañar a nuestra comunidad durante el periodo 2026-2027.</p>
+        </header>
+
+        <div class="team-grid">
+
+          <!-- Presidenta -->
+          <article class="team-card reveal">
+            <div class="team-photo">
+              <img src="assets/img/equipo/xitlally-suarez.svg" alt="Fotografía de Xitlally Suarez" width="400" height="400" loading="lazy">
+            </div>
+            <span class="role">Presidenta</span>
+            <h3>Xitlally Suarez</h3>
+            <p class="career">Fitotecnia</p>
+            <a class="ig-btn" href="https://www.instagram.com/xit_Suarez/" target="_blank" rel="noopener noreferrer" aria-label="Instagram: @xit_Suarez">
+              <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.4.6.2 1 .5 1.5 1 .5.5.8.9 1 1.5.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.4 2.3-.2.6-.5 1-1 1.5-.5.5-.9.8-1.5 1-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.4-.6-.2-1-.5-1.5-1-.5-.5-.8-.9-1-1.5-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.4-2.3.2-.6.5-1 1-1.5.5-.5.9-.8 1.5-1 .4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.7.2-2.1.4-.5.2-.8.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.7.4 2.1.2.5.4.8.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.8-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.8-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.3-.1-1.7-.1-4.8-.1zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm5.4-2.9a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+              @xit_Suarez
+            </a>
           </article>
-          <article class="card">
-            <h3>🦅 Fauna</h3>
-            <ul class="list">
-              <li>Aves rapaces que aprovechan las corrientes de aire.</li>
-              <li>Mamíferos pequeños entre las rocas.</li>
-              <li>Anfibios cerca de arroyos de montaña.</li>
-              <li>Insectos polinizadores en praderas.</li>
-            </ul>
+
+          <!-- Vicepresidente -->
+          <article class="team-card reveal">
+            <div class="team-photo">
+              <img src="assets/img/equipo/mauro-cervantes.svg" alt="Fotografía de Mauro Cervantes" width="400" height="400" loading="lazy">
+            </div>
+            <span class="role">Vicepresidente</span>
+            <h3>Mauro Cervantes</h3>
+            <p class="career">DICEA</p>
+            <!-- Cuenta de Instagram pendiente de verificar por el equipo -->
+            <span class="ig-btn ig-btn--pending" title="Cuenta de Instagram por verificar">
+              <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.4.6.2 1 .5 1.5 1 .5.5.8.9 1 1.5.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.4 2.3-.2.6-.5 1-1 1.5-.5.5-.9.8-1.5 1-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.4-.6-.2-1-.5-1.5-1-.5-.5-.8-.9-1-1.5-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.4-2.3.2-.6.5-1 1-1.5.5-.5.9-.8 1.5-1 .4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.7.2-2.1.4-.5.2-.8.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.7.4 2.1.2.5.4.8.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.8-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.8-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.3-.1-1.7-.1-4.8-.1zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm5.4-2.9a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+              Por verificar
+            </span>
           </article>
-          <article class="card">
-            <h3>🤝 Relación con el ser humano</h3>
-            <ul class="list">
-              <li>Turismo de senderismo y escalada.</li>
-              <li>Agricultura en suelos volcánicos.</li>
-              <li>Uso de aguas termales.</li>
-              <li>Protección de áreas naturales.</li>
-            </ul>
+
+          <!-- Secretaria General -->
+          <article class="team-card reveal">
+            <div class="team-photo">
+              <img src="assets/img/equipo/gabriela-cortes.svg" alt="Fotografía de Gabriela Cortes" width="400" height="400" loading="lazy">
+            </div>
+            <span class="role">Secretaria General</span>
+            <h3>Gabriela Cortes</h3>
+            <p class="career">DICEA</p>
+            <a class="ig-btn" href="https://www.instagram.com/gabyy__cortes10/" target="_blank" rel="noopener noreferrer" aria-label="Instagram: @gabyy__cortes10">
+              <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.4.6.2 1 .5 1.5 1 .5.5.8.9 1 1.5.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.4 2.3-.2.6-.5 1-1 1.5-.5.5-.9.8-1.5 1-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.4-.6-.2-1-.5-1.5-1-.5-.5-.8-.9-1-1.5-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.4-2.3.2-.6.5-1 1-1.5.5-.5.9-.8 1.5-1 .4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.7.2-2.1.4-.5.2-.8.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.7.4 2.1.2.5.4.8.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.8-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.8-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.3-.1-1.7-.1-4.8-.1zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm5.4-2.9a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+              @gabyy__cortes10
+            </a>
           </article>
+
+          <!-- Tesorera -->
+          <article class="team-card reveal">
+            <div class="team-photo">
+              <img src="assets/img/equipo/johana-rojas.svg" alt="Fotografía de Johana Rojas" width="400" height="400" loading="lazy">
+            </div>
+            <span class="role">Tesorera</span>
+            <h3>Johana Rojas</h3>
+            <p class="career">Zootecnia</p>
+            <a class="ig-btn" href="https://www.instagram.com/johana.rjs15/" target="_blank" rel="noopener noreferrer" aria-label="Instagram: @johana.rjs15">
+              <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.4.6.2 1 .5 1.5 1 .5.5.8.9 1 1.5.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.4 2.3-.2.6-.5 1-1 1.5-.5.5-.9.8-1.5 1-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.4-.6-.2-1-.5-1.5-1-.5-.5-.8-.9-1-1.5-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.4-2.3.2-.6.5-1 1-1.5.5-.5.9-.8 1.5-1 .4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.7.2-2.1.4-.5.2-.8.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.7.4 2.1.2.5.4.8.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.8-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.8-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.3-.1-1.7-.1-4.8-.1zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm5.4-2.9a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+              @johana.rjs15
+            </a>
+          </article>
+
+          <!-- Secretario de Deportes -->
+          <article class="team-card reveal">
+            <div class="team-photo">
+              <img src="assets/img/equipo/fabian-sanchez.svg" alt="Fotografía de Fabián Sánchez" width="400" height="400" loading="lazy">
+            </div>
+            <span class="role">Secretario de Deportes</span>
+            <h3>Fabián Sánchez</h3>
+            <p class="career">Fitotecnia</p>
+            <a class="ig-btn" href="https://www.instagram.com/fabian_sz_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram: @fabian_sz_">
+              <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.4.6.2 1 .5 1.5 1 .5.5.8.9 1 1.5.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.4 2.3-.2.6-.5 1-1 1.5-.5.5-.9.8-1.5 1-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.4-.6-.2-1-.5-1.5-1-.5-.5-.8-.9-1-1.5-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.4-2.3.2-.6.5-1 1-1.5.5-.5.9-.8 1.5-1 .4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.7.2-2.1.4-.5.2-.8.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.7.4 2.1.2.5.4.8.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.8-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.8-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.3-.1-1.7-.1-4.8-.1zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm5.4-2.9a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+              @fabian_sz_
+            </a>
+          </article>
+
+          <!-- Secretaria de Cultura -->
+          <article class="team-card reveal">
+            <div class="team-photo">
+              <img src="assets/img/equipo/alejandra-dominguez.svg" alt="Fotografía de Alejandra Dominguez" width="400" height="400" loading="lazy">
+            </div>
+            <span class="role">Secretaria de Cultura</span>
+            <h3>Alejandra Dominguez</h3>
+            <p class="career">Preparatoria Agrícola</p>
+            <a class="ig-btn" href="https://www.instagram.com/dominguezz.al/" target="_blank" rel="noopener noreferrer" aria-label="Instagram: @dominguezz.al">
+              <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.4.6.2 1 .5 1.5 1 .5.5.8.9 1 1.5.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.4 2.3-.2.6-.5 1-1 1.5-.5.5-.9.8-1.5 1-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.4-.6-.2-1-.5-1.5-1-.5-.5-.8-.9-1-1.5-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.4-2.3.2-.6.5-1 1-1.5.5-.5.9-.8 1.5-1 .4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.7.2-2.1.4-.5.2-.8.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.7.4 2.1.2.5.4.8.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.8-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.8-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.3-.1-1.7-.1-4.8-.1zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm5.4-2.9a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+              @dominguezz.al
+            </a>
+          </article>
+
+          <!-- Secretaria Académica -->
+          <article class="team-card reveal">
+            <div class="team-photo">
+              <img src="assets/img/equipo/frida-olmos.svg" alt="Fotografía de Frida Olmos" width="400" height="400" loading="lazy">
+            </div>
+            <span class="role">Secretaria Académica</span>
+            <h3>Frida Olmos</h3>
+            <p class="career">Fitotecnia</p>
+            <a class="ig-btn" href="https://www.instagram.com/frida.olm/" target="_blank" rel="noopener noreferrer" aria-label="Instagram: @frida.olm">
+              <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.4.6.2 1 .5 1.5 1 .5.5.8.9 1 1.5.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.4 2.3-.2.6-.5 1-1 1.5-.5.5-.9.8-1.5 1-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.4-.6-.2-1-.5-1.5-1-.5-.5-.8-.9-1-1.5-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.4-2.3.2-.6.5-1 1-1.5.5-.5.9-.8 1.5-1 .4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.7.2-2.1.4-.5.2-.8.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.7.4 2.1.2.5.4.8.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.8-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.8-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.3-.1-1.7-.1-4.8-.1zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm5.4-2.9a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+              @frida.olm
+            </a>
+          </article>
+
+          <!-- Secretario de Difusión y Medios -->
+          <article class="team-card reveal">
+            <div class="team-photo">
+              <img src="assets/img/equipo/david-barrientos.svg" alt="Fotografía de David Barrientos" width="400" height="400" loading="lazy">
+            </div>
+            <span class="role">Secretario de Difusión y Medios</span>
+            <h3>David Barrientos</h3>
+            <p class="career">Horticultura</p>
+            <!-- Cuenta de Instagram pendiente de verificar por el equipo -->
+            <span class="ig-btn ig-btn--pending" title="Cuenta de Instagram por verificar">
+              <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.4.6.2 1 .5 1.5 1 .5.5.8.9 1 1.5.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.4 2.3-.2.6-.5 1-1 1.5-.5.5-.9.8-1.5 1-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.4-.6-.2-1-.5-1.5-1-.5-.5-.8-.9-1-1.5-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.4-2.3.2-.6.5-1 1-1.5.5-.5.9-.8 1.5-1 .4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.7.2-2.1.4-.5.2-.8.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.7.4 2.1.2.5.4.8.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.8-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.8-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.3-.1-1.7-.1-4.8-.1zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm5.4-2.9a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+              Por verificar
+            </span>
+          </article>
+
         </div>
       </div>
     </section>
 
-    <!-- ===================== GALERÍA ===================== -->
-    <section class="section" id="galeria">
+    <!-- ===================== PROPUESTAS ===================== -->
+    <section class="section section-alt" id="propuestas" aria-labelledby="propuestas-title">
       <div class="container">
-        <h2 class="section-title">Galería</h2>
-        <p class="lead">
-          Paisajes representativos de sierras y zonas volcánicas.
-          <em>(Reemplaza estas imágenes por fotos propias en la carpeta <code>img/</code>)</em>
-        </p>
-        <div class="gallery" id="gallery">
-          <figure class="gallery-item">
-            <div class="gallery-placeholder">⛰️</div>
-            <figcaption>Sierra al amanecer</figcaption>
-          </figure>
-          <figure class="gallery-item">
-            <div class="gallery-placeholder">🌄</div>
-            <figcaption>Valle entre montañas</figcaption>
-          </figure>
-          <figure class="gallery-item">
-            <div class="gallery-placeholder">🌋</div>
-            <figcaption>Cono volcánico</figcaption>
-          </figure>
-          <figure class="gallery-item">
-            <div class="gallery-placeholder">🌫️</div>
-            <figcaption>Columna de ceniza</figcaption>
-          </figure>
-          <figure class="gallery-item">
-            <div class="gallery-placeholder">🌲</div>
-            <figcaption>Bosque de altura</figcaption>
-          </figure>
-          <figure class="gallery-item">
-            <div class="gallery-placeholder">💧</div>
-            <figcaption>Termales volcánicas</figcaption>
-          </figure>
+        <header class="section-head reveal">
+          <span class="eyebrow">Propuestas</span>
+          <h2 id="propuestas-title">Ideas claras, organizadas por áreas</h2>
+          <p>Nuestro plan de trabajo se divide en seis ejes que atienden las necesidades académicas, culturales, deportivas y de bienestar de la comunidad estudiantil.</p>
+        </header>
+
+        <div class="proposals-grid">
+
+          <article class="proposal-card reveal">
+            <span class="proposal-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Área Académica</h3>
+            <ul>
+              <li>Asesorías y grupos de estudio por materia.</li>
+              <li>Talleres de métodos de estudio y preparación de exámenes.</li>
+              <li>Banco de apuntes y materiales compartidos.</li>
+              <li>Charlas con egresados y especialistas.</li>
+            </ul>
+          </article>
+
+          <article class="proposal-card reveal">
+            <span class="proposal-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"/><path d="M8.5 12.5 7 21l5-3 5 3-1.5-8.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Área Deportiva</h3>
+            <ul>
+              <li>Torneos internos de fútbol, básquetbol y voleibol.</li>
+              <li>Jornadas recreativas y activación física.</li>
+              <li>Gestión de espacios y material deportivo.</li>
+              <li>Impulso a equipos representativos.</li>
+            </ul>
+          </article>
+
+          <article class="proposal-card reveal">
+            <span class="proposal-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Área Cultural</h3>
+            <ul>
+              <li>Festival cultural y noche de talentos.</li>
+              <li>Talleres de danza, música y pintura.</li>
+              <li>Concursos de fotografía y poesía.</li>
+              <li>Salidas culturales y visitas guiadas.</li>
+            </ul>
+          </article>
+
+          <article class="proposal-card reveal">
+            <span class="proposal-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h2l4 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15 8a4 4 0 0 1 0 8"/><path d="M18 5a8 8 0 0 1 0 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Difusión y Medios</h3>
+            <ul>
+              <li>Comunicación oficial clara y oportuna en redes.</li>
+              <li>Cobertura de eventos y actividades.</li>
+              <li>Diseño de materiales informativos.</li>
+              <li>Boletín digital de la planilla.</li>
+            </ul>
+          </article>
+
+          <article class="proposal-card reveal">
+            <span class="proposal-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-9.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5C19 15.6 12 20 12 20z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Bienestar y Tesorería</h3>
+            <ul>
+              <li>Transparencia en el manejo de recursos.</li>
+              <li>Apoyo en trámites y servicios estudiantiles.</li>
+              <li>Campañas de salud y bienestar.</li>
+              <li>Informe periódico de ingresos y gastos.</li>
+            </ul>
+          </article>
+
+          <article class="proposal-card reveal">
+            <span class="proposal-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10"/><path d="M19 21V10"/><path d="M9 21V10"/><path d="M15 21V10"/><path d="M12 3 21 8H3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Representación y Gestión</h3>
+            <ul>
+              <li>Representar a los estudiantes ante las autoridades.</li>
+              <li>Canal directo y buzón de propuestas.</li>
+              <li>Convenios y apoyos con instituciones.</li>
+              <li>Seguimiento puntual a las demandas del estudiantado.</li>
+            </ul>
+          </article>
+
         </div>
       </div>
     </section>
 
-    <!-- ===================== CONCLUSIONES ===================== -->
-    <section class="section section-alt" id="conclusiones">
-      <div class="container narrow">
-        <h2 class="section-title">Conclusiones</h2>
-        <ol class="list numbered">
-          <li>
-            Las sierras y los volcanes son formaciones de origen distinto:
-            los primeros por el plegamiento de la corteza, los segundos por
-            la actividad ígnea.
-          </li>
-          <li>
-            Ambos modelan el clima, el suelo y la distribución de la vida
-            en su entorno.
-          </li>
-          <li>
-            Los suelos volcánicos son muy fértiles, pero conviven con
-            riesgos naturales que exigen prevención.
-          </li>
-          <li>
-            Conocer el medio geológico nos permite aprovecharlo de forma
-            responsable y cuidarlo para las futuras generaciones.
-          </li>
-        </ol>
-      </div>
-    </section>
+    <!-- ===================== CONTACTO ===================== -->
+    <section class="section" id="contacto" aria-labelledby="contacto-title">
+      <div class="container contact-grid">
+        <div class="contact-intro reveal">
+          <span class="eyebrow">Contacto</span>
+          <h2 id="contacto-title">Hablemos de tus ideas</h2>
+          <p>¿Tienes una propuesta, una duda o una iniciativa para nuestra escuela? Escríbenos por Instagram. Cada mensaje cuenta y cada idea suma.</p>
+          <a class="btn btn-primary" href="https://www.instagram.com/xit_Suarez/" target="_blank" rel="noopener noreferrer">
+            <svg class="ig-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.3 2.3.4.6.2 1 .5 1.5 1 .5.5.8.9 1 1.5.2.4.4 1.1.4 2.3.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.9-.4 2.3-.2.6-.5 1-1 1.5-.5.5-.9.8-1.5 1-.4.2-1.1.4-2.3.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.3-2.3-.4-.6-.2-1-.5-1.5-1-.5-.5-.8-.9-1-1.5-.2-.4-.4-1.1-.4-2.3C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.9.4-2.3.2-.6.5-1 1-1.5.5-.5.9-.8 1.5-1 .4-.2 1.1-.4 2.3-.4C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.7.2-2.1.4-.5.2-.8.4-1.2.8-.4.4-.6.7-.8 1.2-.2.4-.3 1-.4 2.1-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.7.4 2.1.2.5.4.8.8 1.2.4.4.7.6 1.2.8.4.2 1 .3 2.1.4 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.7-.2 2.1-.4.5-.2.8-.4 1.2-.8.4-.4.6-.7.8-1.2.2-.4.3-1 .4-2.1.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.7-.4-2.1-.2-.5-.4-.8-.8-1.2-.4-.4-.7-.6-1.2-.8-.4-.2-1-.3-2.1-.4-1.3-.1-1.7-.1-4.8-.1zM12 6.8a5.2 5.2 0 1 1 0 10.4 5.2 5.2 0 0 1 0-10.4zm0 1.8a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8zm5.4-2.9a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></svg>
+            Escríbenos por Instagram
+          </a>
+          <p class="contact-note">También puedes contactar a cualquier integrante desde su tarjeta en la sección <a href="#equipo">Nuestro equipo</a>.</p>
+        </div>
 
-    <!-- ===================== REFERENCIAS ===================== -->
-    <section class="section" id="referencias">
-      <div class="container narrow">
-        <h2 class="section-title">Referencias</h2>
-        <ul class="list refs">
-          <li>USGS — Volcano Hazards Program (usgs.gov)</li>
-          <li>National Geographic — Montañas y volcanes</li>
-          <li>Enciclopedia Britannica — Orogenesis</li>
-          <li>Material de clase — Geografía, séptimo grado</li>
-        </ul>
+        <div class="contact-cards">
+          <article class="contact-card reveal">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg>
+            </span>
+            <div>
+              <h3>Redes sociales</h3>
+              <p>Muy pronto habilitaremos la cuenta oficial de la planilla. Mientras tanto, la presidenta está disponible para escucharte.</p>
+              <a href="https://www.instagram.com/xit_Suarez/" target="_blank" rel="noopener noreferrer">@xit_Suarez</a>
+            </div>
+          </article>
+
+          <article class="contact-card reveal">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.6 1 1.5 1 2.5h6c0-1 .3-1.9 1-2.5A6 6 0 0 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <h3>Buzón de propuestas</h3>
+              <p>Comparte tus ideas para mejorar nuestra escuela. Tu voz construye la planilla.</p>
+              <a href="https://www.instagram.com/xit_Suarez/" target="_blank" rel="noopener noreferrer">Enviar una propuesta</a>
+            </div>
+          </article>
+
+          <article class="contact-card reveal">
+            <span class="contact-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V10"/><path d="M19 21V10"/><path d="M9 21V10"/><path d="M15 21V10"/><path d="M12 3 21 8H3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <h3>AEEP-UACh</h3>
+              <p>Planilla estudiantil <strong>Entre Sierras y Volcanes</strong> · Periodo 2026-2027.</p>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
   </main>
 
   <!-- ===================== PIE ===================== -->
-  <footer class="footer">
+  <footer class="site-footer">
     <div class="container footer-grid">
-      <div>
-        <h4>Entre Sierras y Volcanes</h4>
-        <p>Proyecto escolar de geografía.</p>
+      <div class="footer-brand">
+        <img src="assets/img/logo.svg" alt="" width="64" height="64" loading="lazy">
+        <div>
+          <strong>Entre Sierras y Volcanes</strong>
+          <p>“Sierras que nos dan raíces, volcanes que nos dan fuerza”.</p>
+        </div>
       </div>
       <div>
-        <h4>Navegación</h4>
-        <a href="#sierras">Sierras</a>
-        <a href="#volcanes">Volcanes</a>
-        <a href="#galeria">Galería</a>
+        <h3>Navegación</h3>
+        <a href="#inicio">Inicio</a>
+        <a href="#equipo">Nuestro equipo</a>
+        <a href="#propuestas">Propuestas</a>
+        <a href="#contacto">Contacto</a>
       </div>
       <div>
-        <h4>Contacto</h4>
-        <p>entsierrasyvolcanes.great-site.net</p>
+        <h3>AEEP-UACh</h3>
+        <p>Planilla estudiantil</p>
+        <p>Periodo 2026-2027</p>
       </div>
     </div>
-    <p class="copyright">© <span id="year"></span> Entre Sierras y Volcanes. Todos los derechos reservados.</p>
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Entre Sierras y Volcanes · AEEP-UACh</p>
+      <p>Hecho con compromiso por y para el estudiantado.</p>
+    </div>
   </footer>
 
   <button class="to-top" id="toTop" aria-label="Volver arriba">↑</button>
