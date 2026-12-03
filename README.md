@@ -22,15 +22,14 @@ Sitio web oficial de la planilla estudiantil **Entre Sierras y Volcanes** de
 ├── assets/
 │   └── img/
 │       ├── logo-oficial.png  # Logotipo oficial de la planilla (círculo, fondo transparente)
-│       └── equipo/            # Fotos del equipo (8 archivos)
-│           ├── xitlally-suarez.svg
-│           ├── mauro-cervantes.svg
-│           ├── gabriela-cortes.svg
-│           ├── johana-rojas.svg
-│           ├── fabian-sanchez.svg
-│           ├── alejandra-dominguez.svg
-│           ├── frida-olmos.svg
-│           └── david-barrientos.svg
+│       └── equipo/            # Fotos del equipo (7 integrantes)
+│           ├── mauro-cervantes.jpg
+│           ├── xitlally-suarez.jpg
+│           ├── gabriela-cortes.jpg
+│           ├── johana-rojas.jpg
+│           ├── fabian-sanchez.jpg
+│           ├── alejandra-dominguez.jpg
+│           └── frida-olmos.jpg
 ├── robots.txt                 # Permite la indexación del sitio
 ├── README.md
 └── .gitignore
@@ -42,19 +41,16 @@ Sitio web oficial de la planilla estudiantil **Entre Sierras y Volcanes** de
 
 | Cargo | Nombre | Carrera | Instagram |
 |---|---|---|---|
-| Presidenta | Xitlally Suarez | Fitotecnia | [@xit_Suarez](https://www.instagram.com/xit_Suarez/) |
-| Vicepresidente | Mauro Cervantes | [@J_bal64](https://www.instagram.com/j_bal64/) |
+| Presidente | Mauro Cervantes | DICEA | [@J_bal64](https://www.instagram.com/j_bal64/) |
+| Vicepresidenta | Xitlally Suarez | Fitotecnia | [@xit_Suarez](https://www.instagram.com/xit_Suarez/) |
 | Secretaria General | Gabriela Cortes | DICEA | [@gabyy__cortes10](https://www.instagram.com/gabyy__cortes10/) |
 | Tesorera | Johana Rojas | Zootecnia | [@johana.rjs15](https://www.instagram.com/johana.rjs15/) |
 | Secretario de Deportes | Fabián Sánchez | Fitotecnia | [@fabian_sz_](https://www.instagram.com/fabian_sz_/) |
 | Secretaria de Cultura | Alejandra Dominguez | Preparatoria Agrícola | [@dominguezz.al](https://www.instagram.com/dominguezz.al/) |
 | Secretaria Académica | Frida Olmos | Fitotecnia | [@frida.olm](https://www.instagram.com/frida.olm/) |
-| Secretario de Difusión y Medios | David Barrientos | Horticultura | [@by_d_a_v_i_d](https://www.instagram.com/by_d_a_v_i_d/) |
 
 
-> **Nota:** en el cartel de la planilla aparecen posibles cuentas para Mauro
-> (`J_bal64`) y David (`by_d_a_v_i_d`). No se incluyeron como enlaces porque
-> están pendientes de verificar. Cuando se confirmen, actualizar el HTML.
+> **Nota:** la cuenta de Mauro (`J_bal64`) se tomó del cartel de la planilla.
 
 ---
 
@@ -144,6 +140,6 @@ htdocs/
 ## ✅ Pendientes recomendados
 
 - [ ] Reemplazar las 8 fotos provisionales por las fotografías reales.
-- [ ] Verificar y agregar los Instagram de Mauro y David.
+- [ ] Verificar y agregar el Instagram de Mauro.
 - [x] Sustituir el logotipo vectorial por el logotipo oficial (logo-oficial.png, 800x800, fondo transparente).
 - [x] Enlazar la cuenta oficial de Instagram de la planilla.

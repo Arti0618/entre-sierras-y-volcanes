@@ -123,7 +123,7 @@
     {
       id: "xitlally",
       name: "Xitlally Suarez",
-      role: "Presidenta",
+      role: "Vicepresidenta",
       career: "Fitotecnia",
       photo: "assets/img/equipo/xitlally-suarez.jpg",
       alt: "Fotografía de Xitlally Suarez",
@@ -154,7 +154,7 @@
     {
       id: "mauro",
       name: "Mauro Cervantes",
-      role: "Vicepresidente",
+      role: "Presidente",
       career: "DICEA",
       photo: "assets/img/equipo/mauro-cervantes.jpg",
       alt: "Fotografía de Mauro Cervantes",
@@ -221,21 +221,6 @@
         "Comprobación ordenada: Conservar los comprobantes y respaldos de cada gasto realizado.",
         "Balances por evento: Conocer los resultados económicos al finalizar cada actividad.",
         "Compras inteligentes: Comparar precios y opciones antes de realizar cualquier adquisición.",
-      ],
-    },
-    {
-      id: "david",
-      name: "David Barrientos",
-      role: "Secretario de Difusión y Medios",
-      career: "Horticultura",
-      photo: "assets/img/equipo/david-barrientos.jpg",
-      alt: "Fotografía de David Barrientos",
-      listTitle: "Difusión y Medios",
-      proposals: [
-        "Generar identidad",
-        "Mejorar la difusión de sus actividades",
-        "Fortalecer la comunicación de la comunidad",
-        "Mantener informada a nuestra comunidad",
       ],
     },
   ];
